@@ -567,25 +567,14 @@ Declaration(Class(obo:UBERON_0016525))
 Declaration(Class(obo:elevated_cerebral_spinal_fluid_pressure))
 Declaration(ObjectProperty(obo:BFO_0000050))
 Declaration(ObjectProperty(obo:BFO_0000051))
-Declaration(ObjectProperty(obo:BFO_0000052))
 Declaration(ObjectProperty(obo:BFO_0000054))
 Declaration(ObjectProperty(obo:BFO_0000055))
-Declaration(ObjectProperty(obo:BFO_0000057))
 Declaration(ObjectProperty(obo:BFO_0000066))
-Declaration(ObjectProperty(obo:BFO_0000087))
-Declaration(ObjectProperty(obo:BFO_0000110))
 Declaration(ObjectProperty(obo:BFO_0000113))
-Declaration(ObjectProperty(obo:BFO_0000117))
-Declaration(ObjectProperty(obo:BFO_0000118))
 Declaration(ObjectProperty(obo:BFO_0000121))
 Declaration(ObjectProperty(obo:BFO_0000127))
-Declaration(ObjectProperty(obo:BFO_0000132))
 Declaration(ObjectProperty(obo:BFO_0000133))
 Declaration(ObjectProperty(obo:BFO_0000139))
-Declaration(ObjectProperty(obo:BFO_0000158))
-Declaration(ObjectProperty(obo:BFO_0000171))
-Declaration(ObjectProperty(obo:BFO_0000178))
-Declaration(ObjectProperty(obo:BFO_0000186))
 Declaration(ObjectProperty(obo:IAO_0000136))
 Declaration(ObjectProperty(obo:ND_0004000))
 Declaration(ObjectProperty(obo:ND_0004001))
@@ -600,7 +589,11 @@ Declaration(ObjectProperty(obo:ND_0004009))
 Declaration(ObjectProperty(obo:ND_0004010))
 Declaration(ObjectProperty(obo:ND_0004011))
 Declaration(ObjectProperty(obo:ND_0004012))
+Declaration(ObjectProperty(obo:RO_0000052))
+Declaration(ObjectProperty(obo:RO_0000053))
 Declaration(ObjectProperty(obo:RO_0000056))
+Declaration(ObjectProperty(obo:RO_0000057))
+Declaration(ObjectProperty(obo:RO_0000087))
 Declaration(ObjectProperty(obo:RO_0001000))
 Declaration(ObjectProperty(obo:RO_0001025))
 Declaration(AnnotationProperty(obo:IAO_0000411))
@@ -672,11 +665,6 @@ AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000050 obo:obi.owl)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000051 obo:obi.owl)
 
-# Object Property: obo:BFO_0000052 (obo:BFO_0000052)
-
-AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000052 obo:obi.owl)
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000052 obo:bfo.owl)
-
 # Object Property: obo:BFO_0000054 (realized in)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000054 obo:obi.owl)
@@ -687,34 +675,13 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000054 obo:bfo.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000055 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000055 obo:bfo.owl)
 
-# Object Property: obo:BFO_0000057 (obo:BFO_0000057)
-
-AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000057 obo:obi.owl)
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000057 obo:bfo.owl)
-
 # Object Property: obo:BFO_0000066 (occurs in)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000066 obo:bfo.owl)
 
-# Object Property: obo:BFO_0000087 (obo:BFO_0000087)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000087 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000110 (obo:BFO_0000110)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000110 obo:bfo.owl)
-
 # Object Property: obo:BFO_0000113 (obo:BFO_0000113)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000113 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000117 (obo:BFO_0000117)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000117 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000118 (obo:BFO_0000118)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000118 obo:bfo.owl)
 
 # Object Property: obo:BFO_0000121 (obo:BFO_0000121)
 
@@ -724,10 +691,6 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000121 obo:bfo.owl)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000127 obo:bfo.owl)
 
-# Object Property: obo:BFO_0000132 (obo:BFO_0000132)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000132 obo:bfo.owl)
-
 # Object Property: obo:BFO_0000133 (obo:BFO_0000133)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000133 obo:bfo.owl)
@@ -735,22 +698,6 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000133 obo:bfo.owl)
 # Object Property: obo:BFO_0000139 (obo:BFO_0000139)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000139 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000158 (obo:BFO_0000158)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000158 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000171 (obo:BFO_0000171)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000171 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000178 (obo:BFO_0000178)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000178 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000186 (obo:BFO_0000186)
-
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000186 obo:bfo.owl)
 
 # Object Property: obo:IAO_0000136 (is about)
 
@@ -972,8 +919,8 @@ AnnotationAssertion(obo:IAO_0000119 obo:ND_0000001 "http://www.nlm.nih.gov/medli
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000001 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12681")
 AnnotationAssertion(rdfs:label obo:ND_0000001 "neurological disease")
 SubClassOf(obo:ND_0000001 obo:OGMS_0000031)
-SubClassOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:BFO_0000052 obo:OGMS_0000087))
 SubClassOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:BFO_0000113 obo:ND_0005501))
+SubClassOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:RO_0000052 obo:OGMS_0000087))
 
 # Class: obo:ND_0000002 (central nervous system disease)
 
@@ -988,7 +935,7 @@ AnnotationAssertion(rdfs:comment obo:ND_0000002 "A neurological disease realized
 One problem: does this mean ALL processes, how is relavence decided?")
 AnnotationAssertion(rdfs:comment obo:ND_0000002 "Diseases of any component of the brain (including the cerebral hemispheres, diencephalon, brain stem, and cerebellum) or the spinal cord.")
 AnnotationAssertion(rdfs:label obo:ND_0000002 "central nervous system disease")
-EquivalentClasses(obo:ND_0000002 ObjectIntersectionOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005501 ObjectSomeValuesFrom(obo:BFO_0000171 obo:ND_0002023)))))
+EquivalentClasses(obo:ND_0000002 ObjectIntersectionOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005501 ObjectSomeValuesFrom(obo:RO_0001025 obo:ND_0002023)))))
 SubClassOf(obo:ND_0000002 obo:ND_0000001)
 
 # Class: obo:ND_0000003 (peripheral nervous system disease)
@@ -1299,7 +1246,7 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000024 "http://ontology.neuinfo.o
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000024 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi")
 AnnotationAssertion(rdfs:label obo:ND_0000024 "demyelinating disease")
 SubClassOf(obo:ND_0000024 obo:ND_0000001)
-SubClassOf(obo:ND_0000024 ObjectSomeValuesFrom(obo:BFO_0000054 ObjectIntersectionOf(obo:ND_0006019 ObjectSomeValuesFrom(obo:BFO_0000118 obo:ND_0006001))))
+SubClassOf(obo:ND_0000024 ObjectSomeValuesFrom(obo:BFO_0000054 ObjectIntersectionOf(obo:ND_0006019 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006001))))
 
 # Class: obo:ND_0000025 (central pontine myelinolysis)
 
@@ -2689,7 +2636,7 @@ From:
 http://en.wikipedia.org/wiki/Braak_staging")
 AnnotationAssertion(rdfs:comment obo:ND_0000139 "belongs to a group of conditions called motor system disorders, which are the result of the loss of dopamine-producing brain cells. The four primary symptoms of PD are tremor, or trembling in hands, arms, legs, jaw, and face; rigidity, or stiffness of the limbs and trunk; bradykinesia, or slowness of movement; and postural instability, or impaired balance and coordination. (A disease characterized as a progressive motor disability manifested by tremors, shaking, muscular rigidity, and lack of postural reflexes. (PSY) * A progressive, degenerative neurologic disease characterized by a TREMOR that is maximal at rest, retropulsion (i.e. a tendency to fall backwards), rigidity, stooped posture, slowness of voluntary movements, and a masklike facial expression. Pathologic features include loss of melanin containing neurons in the substantia nigra and other pigmented nuclei of the brainstem. LEWY BODIES are present in the substantia nigra and locus coeruleus but may also be found in a related condition (LEWY BODY DISEASE, DIFFUSE) characterized by dementia in combination with varying degrees of parkinsonism. (Adams et al., Principles of Neurology, 6th ed, p1059, pp1067-75) (MSH) * progressive, degenerative disorder of the nervous system characterized by tremors, rigidity, bradykinesia, postural instability, and gait abnormalities; caused by a loss of neurons and a decrease of dopamine in the basal ganglia. (CSP) )")
 AnnotationAssertion(rdfs:label obo:ND_0000139 "Parkinsons disease")
-EquivalentClasses(obo:ND_0000139 ObjectIntersectionOf(obo:ND_0000068 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005505 ObjectSomeValuesFrom(obo:BFO_0000171 obo:UBERON_0001965))) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003001) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006021)))
+EquivalentClasses(obo:ND_0000139 ObjectIntersectionOf(obo:ND_0000068 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005505 ObjectSomeValuesFrom(obo:RO_0001025 obo:UBERON_0001965))) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003001) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006021)))
 SubClassOf(obo:ND_0000139 obo:ND_0000068)
 
 # Class: obo:ND_0000140 (Picks disease)
@@ -3266,7 +3213,7 @@ bacterial
 fungal
 > example of agent")
 AnnotationAssertion(rdfs:label obo:ND_0000180 "infectious neurological disease")
-EquivalentClasses(obo:ND_0000180 ObjectIntersectionOf(obo:ND_0000001 ObjectAllValuesFrom(obo:BFO_0000054 ObjectIntersectionOf(obo:ND_0006019 ObjectSomeValuesFrom(obo:BFO_0000057 ObjectUnionOf(obo:NCBITaxon_10239 obo:NCBITaxon_2))))))
+EquivalentClasses(obo:ND_0000180 ObjectIntersectionOf(obo:ND_0000001 ObjectAllValuesFrom(obo:BFO_0000054 ObjectIntersectionOf(obo:ND_0006019 ObjectSomeValuesFrom(obo:RO_0000057 ObjectUnionOf(obo:NCBITaxon_10239 obo:NCBITaxon_2))))))
 SubClassOf(obo:ND_0000180 obo:ND_0000001)
 
 # Class: obo:ND_0000181 (vascular neurological disease)
@@ -3298,7 +3245,7 @@ Perhaps your concern is that the current textual definition stipulates that the 
 -APC")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000183 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0000183 "autoimmune neurological disease")
-EquivalentClasses(obo:ND_0000183 ObjectIntersectionOf(obo:ND_0000001 ObjectAllValuesFrom(obo:BFO_0000054 ObjectIntersectionOf(obo:ND_0006019 ObjectSomeValuesFrom(obo:BFO_0000118 obo:ND_0006017)))))
+EquivalentClasses(obo:ND_0000183 ObjectIntersectionOf(obo:ND_0000001 ObjectAllValuesFrom(obo:BFO_0000054 ObjectIntersectionOf(obo:ND_0006019 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006017)))))
 SubClassOf(obo:ND_0000183 obo:ND_0000001)
 
 # Class: obo:ND_0000184 (neoplastic neurological disease)
@@ -3988,7 +3935,7 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0001070 "Mark Jensen")
 AnnotationAssertion(obo:IAO_0000232 obo:ND_0001070 "Change entity URI")
 AnnotationAssertion(rdfs:label obo:ND_0001070 "diagnosis of secondary progressive multiple sclerosis")
 SubClassOf(obo:ND_0001070 obo:ND_0001065)
-SubClassOf(obo:ND_0001070 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:COB_0000022 ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006051))))))
+SubClassOf(obo:ND_0001070 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:COB_0000022 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000053 obo:ND_0000036) ObjectSomeValuesFrom(obo:RO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006051))))))
 
 # Class: obo:ND_0001071 (diagnosis of primary progressive multiple sclerosis)
 
@@ -4000,7 +3947,7 @@ AnnotationAssertion(obo:IAO_0000232 obo:ND_0001071 "Change entity URI")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0001071 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12516")
 AnnotationAssertion(rdfs:label obo:ND_0001071 "diagnosis of primary progressive multiple sclerosis")
 SubClassOf(obo:ND_0001071 obo:ND_0001065)
-SubClassOf(obo:ND_0001071 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000032) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000056 obo:ND_0000202))))
+SubClassOf(obo:ND_0001071 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000053 obo:ND_0000032) ObjectSomeValuesFrom(obo:RO_0000056 obo:ND_0000202))))
 
 # Class: obo:ND_0001072 (diagnosis of relapsing remitting multiple sclerosis)
 
@@ -4011,7 +3958,7 @@ AnnotationAssertion(obo:IAO_0000232 obo:ND_0001072 "Change entity URI")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0001072 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518")
 AnnotationAssertion(rdfs:label obo:ND_0001072 "diagnosis of relapsing remitting multiple sclerosis")
 SubClassOf(obo:ND_0001072 obo:ND_0001065)
-SubClassOf(obo:ND_0001072 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006054))))))
+SubClassOf(obo:ND_0001072 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000053 obo:ND_0000036) ObjectSomeValuesFrom(obo:RO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006054))))))
 
 # Class: obo:ND_0001073 (diagnosis of transverse myelitis)
 
@@ -5090,7 +5037,7 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0005013 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0005013 "tau")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0005013 "http://en.wikipedia.org/wiki/Tau_protein")
 AnnotationAssertion(rdfs:label obo:ND_0005013 "tau protein")
-EquivalentClasses(obo:ND_0005013 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005020)))
+EquivalentClasses(obo:ND_0005013 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005020)))
 SubClassOf(obo:ND_0005013 obo:ND_00055012)
 
 # Class: obo:ND_0005015 (amyloid beta protein)
@@ -5115,7 +5062,7 @@ AnnotationAssertion(obo:IAO_0000119 obo:ND_0005015 "http://en.wikipedia.org/wiki
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0005015 "http://pir.georgetown.edu/cgi-bin/pro/entry_pro?id=PR:000004168")
 AnnotationAssertion(rdfs:comment obo:ND_0005015 "*** possibly CHANGE LABEL TO  'amyloid beta (A4) precursor protein' ***")
 AnnotationAssertion(rdfs:label obo:ND_0005015 "amyloid beta protein")
-EquivalentClasses(obo:ND_0005015 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005017)))
+EquivalentClasses(obo:ND_0005015 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005017)))
 SubClassOf(obo:ND_0005015 obo:ND_00055012)
 
 # Class: obo:ND_0005016 (amyloid beta protein fragment)
@@ -5132,7 +5079,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0005017 "An amyloid beta protein part
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005017 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0005017 "amyloid beta part")
 AnnotationAssertion(rdfs:label obo:ND_0005017 "amyloid beta protein part")
-EquivalentClasses(obo:ND_0005017 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000186 obo:ND_0005015)))
+EquivalentClasses(obo:ND_0005017 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_0005015)))
 SubClassOf(obo:ND_0005017 obo:ND_0005033)
 
 # Class: obo:ND_0005018 (protein fragment)
@@ -5154,7 +5101,7 @@ SubClassOf(obo:ND_0005019 obo:ND_0005018)
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0005020 "A tau protein part is a peptide or polypeptide that is a fiat object part of a larger tau protein.  When a tau protein part is proteolytically derived from a tau protein, it becomes a tau protein fragment.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005020 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005020 "tau protein part")
-EquivalentClasses(obo:ND_0005020 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000186 obo:ND_0005013)))
+EquivalentClasses(obo:ND_0005020 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_0005013)))
 SubClassOf(obo:ND_0005020 obo:ND_0005033)
 
 # Class: obo:ND_0005021 (alpha synuclein protein)
@@ -5162,7 +5109,7 @@ SubClassOf(obo:ND_0005020 obo:ND_0005033)
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005021 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0005021 "alpha-synuclein protein")
 AnnotationAssertion(rdfs:label obo:ND_0005021 "alpha synuclein protein")
-EquivalentClasses(obo:ND_0005021 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005022)))
+EquivalentClasses(obo:ND_0005021 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005022)))
 SubClassOf(obo:ND_0005021 obo:ND_00055012)
 
 # Class: obo:ND_0005022 (alpha synuclein protein part)
@@ -5170,7 +5117,7 @@ SubClassOf(obo:ND_0005021 obo:ND_00055012)
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005022 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0005022 "alpha-synuclein protein part")
 AnnotationAssertion(rdfs:label obo:ND_0005022 "alpha synuclein protein part")
-EquivalentClasses(obo:ND_0005022 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000186 obo:ND_0005021)))
+EquivalentClasses(obo:ND_0005022 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_0005021)))
 SubClassOf(obo:ND_0005022 obo:ND_0005033)
 
 # Class: obo:ND_0005023 (alpha synuclein protein fragment)
@@ -5184,14 +5131,14 @@ SubClassOf(obo:ND_0005023 obo:ND_0005018)
 
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005024 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005024 "ubiquitin protein")
-EquivalentClasses(obo:ND_0005024 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005025)))
+EquivalentClasses(obo:ND_0005024 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005025)))
 SubClassOf(obo:ND_0005024 obo:ND_00055012)
 
 # Class: obo:ND_0005025 (ubiquitin protein part)
 
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005025 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005025 "ubiquitin protein part")
-EquivalentClasses(obo:ND_0005025 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000186 obo:ND_0005024)))
+EquivalentClasses(obo:ND_0005025 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_0005024)))
 SubClassOf(obo:ND_0005025 obo:ND_0005033)
 
 # Class: obo:ND_0005026 (ubiquitin protein fragment)
@@ -5204,14 +5151,14 @@ SubClassOf(obo:ND_0005026 obo:ND_0005018)
 
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005027 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005027 "neurofilament protein")
-EquivalentClasses(obo:ND_0005027 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005028)))
+EquivalentClasses(obo:ND_0005027 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005028)))
 SubClassOf(obo:ND_0005027 obo:ND_00055012)
 
 # Class: obo:ND_0005028 (neurofilament protein part)
 
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005028 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005028 "neurofilament protein part")
-EquivalentClasses(obo:ND_0005028 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000186 obo:ND_0005027)))
+EquivalentClasses(obo:ND_0005028 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_0005027)))
 SubClassOf(obo:ND_0005028 obo:ND_0005033)
 
 # Class: obo:ND_0005029 (neurofilament protein fragment)
@@ -5224,14 +5171,14 @@ SubClassOf(obo:ND_0005029 obo:ND_0005018)
 
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005030 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005030 "alpha B crystallin protein")
-EquivalentClasses(obo:ND_0005030 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005031)))
+EquivalentClasses(obo:ND_0005030 ObjectIntersectionOf(obo:ND_00055012 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005031)))
 SubClassOf(obo:ND_0005030 obo:ND_00055012)
 
 # Class: obo:ND_0005031 (alpha B crystallin protein part)
 
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005031 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005031 "alpha B crystallin protein part")
-EquivalentClasses(obo:ND_0005031 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000186 obo:ND_0005030)))
+EquivalentClasses(obo:ND_0005031 ObjectIntersectionOf(obo:ND_0005033 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_0005030)))
 SubClassOf(obo:ND_0005031 obo:ND_0005033)
 
 # Class: obo:ND_0005032 (alpha B crystallin protein fragment)
@@ -5249,7 +5196,7 @@ The original intention in creating this class was to identify fiat parts of long
 
 Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0005033 "protein part")
-EquivalentClasses(obo:ND_0005033 ObjectIntersectionOf(obo:BFO_0000040 ObjectSomeValuesFrom(obo:BFO_0000186 obo:ND_00055012)))
+EquivalentClasses(obo:ND_0005033 ObjectIntersectionOf(obo:BFO_0000040 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_00055012)))
 SubClassOf(obo:ND_0005033 obo:BFO_0000040)
 
 # Class: obo:ND_0005037 (prion)
@@ -5293,7 +5240,7 @@ AnnotationAssertion(obo:IAO_0000118 obo:ND_0005500 "amyloid plaque")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0005500 "beta-amyloid plaque")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0005500 "senile plaque")
 AnnotationAssertion(rdfs:label obo:ND_0005500 "amyloid beta plaque")
-EquivalentClasses(obo:ND_0005500 ObjectIntersectionOf(obo:ND_0005504 ObjectSomeValuesFrom(obo:BFO_0000110 obo:PR_000004168)))
+EquivalentClasses(obo:ND_0005500 ObjectIntersectionOf(obo:ND_0005504 ObjectSomeValuesFrom(obo:BFO_0000051 obo:PR_000004168)))
 SubClassOf(obo:ND_0005500 obo:ND_0005504)
 
 # Class: obo:ND_0005501 (neurological disorder)
@@ -5317,7 +5264,7 @@ A polypeptide is a single linear polymer chain of amino acids bonded together by
 
 From: http://en.wikipedia.org/wiki/Protein")
 AnnotationAssertion(rdfs:label obo:ND_00055012 "protein")
-EquivalentClasses(obo:ND_00055012 ObjectIntersectionOf(obo:BFO_0000040 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005033)))
+EquivalentClasses(obo:ND_00055012 ObjectIntersectionOf(obo:BFO_0000040 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005033)))
 SubClassOf(obo:ND_00055012 obo:BFO_0000040)
 
 # Class: obo:ND_0005502 (neurofibrillary tangle)
@@ -5337,7 +5284,7 @@ Neurofibrillary tangles are formed by hyperphosphorylation of a microtubule-asso
 From:
 http://en.wikipedia.org/wiki/Neurofibrillary_tangles")
 AnnotationAssertion(rdfs:label obo:ND_0005502 "neurofibrillary tangle")
-EquivalentClasses(obo:ND_0005502 ObjectIntersectionOf(obo:ND_0005511 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005019)))
+EquivalentClasses(obo:ND_0005502 ObjectIntersectionOf(obo:ND_0005511 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005019)))
 SubClassOf(obo:ND_0005502 obo:ND_0005511)
 
 # Class: obo:ND_0005503 (autoimmune demyelinating disorder)
@@ -5420,7 +5367,7 @@ AnnotationAssertion(obo:IAO_0000232 obo:ND_0005509 "This should probably be a su
 
 -APC")
 AnnotationAssertion(rdfs:label obo:ND_0005509 "alpha synuclein aggregate")
-EquivalentClasses(obo:ND_0005509 ObjectIntersectionOf(obo:ND_0005511 ObjectSomeValuesFrom(obo:BFO_0000110 obo:ND_0005023)))
+EquivalentClasses(obo:ND_0005509 ObjectIntersectionOf(obo:ND_0005511 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005023)))
 SubClassOf(obo:ND_0005509 obo:ND_0005511)
 
 # Class: obo:ND_0005510 (aggresome)
@@ -5528,7 +5475,7 @@ Aggregates of proteins may arise from several mechanisms and may be classified i
 
 Source: http://www.aapsj.org/view.asp?art=aapsj080366")
 AnnotationAssertion(rdfs:label obo:ND_0006003 "protein aggregation")
-EquivalentClasses(obo:ND_0006003 ObjectIntersectionOf(obo:OGMS_0000061 ObjectSomeValuesFrom(obo:BFO_0000057 obo:ND_0005018)))
+EquivalentClasses(obo:ND_0006003 ObjectIntersectionOf(obo:OGMS_0000061 ObjectSomeValuesFrom(obo:RO_0000057 obo:ND_0005018)))
 
 # Class: obo:ND_0006004 (tau protein aggregation)
 
@@ -5536,7 +5483,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0006004 "Tau protein aggregation is t
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006004 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0006004 "tau aggregation")
 AnnotationAssertion(rdfs:label obo:ND_0006004 "tau protein aggregation")
-EquivalentClasses(obo:ND_0006004 ObjectIntersectionOf(obo:ND_0006003 ObjectSomeValuesFrom(obo:BFO_0000057 obo:ND_0005019)))
+EquivalentClasses(obo:ND_0006004 ObjectIntersectionOf(obo:ND_0006003 ObjectSomeValuesFrom(obo:RO_0000057 obo:ND_0005019)))
 SubClassOf(obo:ND_0006004 obo:ND_0006003)
 
 # Class: obo:ND_0006005 (amyloid beta protein aggregation)
@@ -5545,7 +5492,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0006005 "Amyloid beta protein aggrega
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006005 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0006005 "amyloid beta aggregation")
 AnnotationAssertion(rdfs:label obo:ND_0006005 "amyloid beta protein aggregation")
-EquivalentClasses(obo:ND_0006005 ObjectIntersectionOf(obo:ND_0006003 ObjectSomeValuesFrom(obo:BFO_0000057 obo:ND_0005016)))
+EquivalentClasses(obo:ND_0006005 ObjectIntersectionOf(obo:ND_0006003 ObjectSomeValuesFrom(obo:RO_0000057 obo:ND_0005016)))
 SubClassOf(obo:ND_0006005 obo:ND_0006003)
 
 # Class: obo:ND_0006006 (pathological aggresomal response)
@@ -5672,7 +5619,7 @@ SubClassOf(obo:ND_0006020 obo:ND_0006023)
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0006021 "A progressive disease course that realizes Parkinsons disease and involves degeneration of pigmented neurons in the substantia nigra pars compacta.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006021 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0006021 "Parkinsons disease course")
-EquivalentClasses(obo:ND_0006021 ObjectIntersectionOf(obo:ND_0006037 ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000139) ObjectSomeValuesFrom(obo:BFO_0000117 ObjectIntersectionOf(obo:ND_0006000 ObjectSomeValuesFrom(obo:BFO_0000066 obo:UBERON_0001965)))))
+EquivalentClasses(obo:ND_0006021 ObjectIntersectionOf(obo:ND_0006037 ObjectSomeValuesFrom(obo:BFO_0000051 ObjectIntersectionOf(obo:ND_0006000 ObjectSomeValuesFrom(obo:BFO_0000066 obo:UBERON_0001965))) ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000139)))
 SubClassOf(obo:ND_0006021 obo:ND_0006037)
 
 # Class: obo:ND_0006022 (vascular disease resulting in dementia disease course)
@@ -5691,7 +5638,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0006023 "A progressive disease course
 ***Expand on this!")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006023 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0006023 "tauopathy disease course")
-EquivalentClasses(obo:ND_0006023 ObjectIntersectionOf(obo:ND_0006042 ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000151) ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006000) ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006004)))
+EquivalentClasses(obo:ND_0006023 ObjectIntersectionOf(obo:ND_0006042 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006000) ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006004) ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000151)))
 SubClassOf(obo:ND_0006023 obo:ND_0006042)
 
 # Class: obo:ND_0006024 (corticobasal degeneration disease course)
@@ -5701,7 +5648,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0006024 "A progressive disease course
 ***Expand on this!")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006024 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0006024 "corticobasal degeneration disease course")
-EquivalentClasses(obo:ND_0006024 ObjectIntersectionOf(obo:ND_0006023 ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000169) ObjectSomeValuesFrom(obo:BFO_0000117 ObjectIntersectionOf(obo:ND_0006000 ObjectSomeValuesFrom(obo:BFO_0000066 obo:UBERON_0001870)))))
+EquivalentClasses(obo:ND_0006024 ObjectIntersectionOf(obo:ND_0006023 ObjectSomeValuesFrom(obo:BFO_0000051 ObjectIntersectionOf(obo:ND_0006000 ObjectSomeValuesFrom(obo:BFO_0000066 obo:UBERON_0001870))) ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000169)))
 SubClassOf(obo:ND_0006024 obo:ND_0006023)
 
 # Class: obo:ND_0006025 (normal pressure hydrocephalus disease course)
@@ -5765,7 +5712,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0006031 "A progressive disease course
 ***Expand on this!")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006031 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0006031 "amyloidopathy disease course")
-EquivalentClasses(obo:ND_0006031 ObjectIntersectionOf(obo:ND_0006042 ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000186) ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006000) ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006005)))
+EquivalentClasses(obo:ND_0006031 ObjectIntersectionOf(obo:ND_0006042 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006000) ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006005) ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000186)))
 SubClassOf(obo:ND_0006031 obo:ND_0006042)
 
 # Class: obo:ND_0006032 (motor neuron disease course)
@@ -5820,7 +5767,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0006037 "A progressive disease course
 ***Expand on this!")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006037 "Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:ND_0006037 "alpha synucleinopathy disease course")
-EquivalentClasses(obo:ND_0006037 ObjectIntersectionOf(obo:ND_0006042 ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000068) ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006000) ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006043)))
+EquivalentClasses(obo:ND_0006037 ObjectIntersectionOf(obo:ND_0006042 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006000) ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006043) ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000068)))
 SubClassOf(obo:ND_0006037 obo:ND_0006042)
 
 # Class: obo:ND_0006038 (Lewy body disease course)
@@ -5866,7 +5813,7 @@ This defintion needs fixing. Makes no sense to say \"involves\". What is that? A
 
 Why not simply: \"A disease course that realizes a neurodegenerative disease\"?")
 AnnotationAssertion(rdfs:label obo:ND_0006042 "neurodegenerative disease course")
-EquivalentClasses(obo:ND_0006042 ObjectIntersectionOf(obo:OGMS_0000065 ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000113) ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006000)))
+EquivalentClasses(obo:ND_0006042 ObjectIntersectionOf(obo:OGMS_0000065 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0006000) ObjectSomeValuesFrom(obo:BFO_0000055 obo:ND_0000113)))
 SubClassOf(obo:ND_0006042 obo:OGMS_0000065)
 
 # Class: obo:ND_0006043 (alpha synuclein protein aggregation)
@@ -5875,7 +5822,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0006043 "Alpha synuclein protein aggr
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0006043 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0006043 "alpha synuclein aggregation")
 AnnotationAssertion(rdfs:label obo:ND_0006043 "alpha synuclein protein aggregation")
-EquivalentClasses(obo:ND_0006043 ObjectIntersectionOf(obo:ND_0006003 ObjectSomeValuesFrom(obo:BFO_0000057 obo:ND_0005023)))
+EquivalentClasses(obo:ND_0006043 ObjectIntersectionOf(obo:ND_0006003 ObjectSomeValuesFrom(obo:RO_0000057 obo:ND_0005023)))
 SubClassOf(obo:ND_0006043 obo:ND_0006003)
 
 # Class: obo:ND_0006051 (secondary progressive disease course)
@@ -5908,7 +5855,7 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0006054 "Mark Jensen")
 AnnotationAssertion(obo:IAO_0000232 obo:ND_0006054 obo:IAO_0000123)
 AnnotationAssertion(rdfs:label obo:ND_0006054 "relapsing remitting disease course")
 SubClassOf(obo:ND_0006054 obo:ND_0006009)
-SubClassOf(obo:ND_0006054 ObjectSomeValuesFrom(obo:BFO_0000132 obo:ND_0000201))
+SubClassOf(obo:ND_0006054 ObjectSomeValuesFrom(obo:BFO_0000050 obo:ND_0000201))
 
 # Class: obo:ND_0006055 (disease course part)
 
@@ -6536,7 +6483,7 @@ From pages 8-9 of Ceusters and Smith \"Foundations for a realist ontology of men
 
 Alexander P. Cox")
 SubClassOf(obo:OGMS_0000045 ObjectSomeValuesFrom(obo:BFO_0000127 obo:OGMS_0000031))
-SubClassOf(obo:OGMS_0000045 ObjectSomeValuesFrom(obo:BFO_0000171 obo:OGMS_0000087))
+SubClassOf(obo:OGMS_0000045 ObjectSomeValuesFrom(obo:RO_0001025 obo:OGMS_0000087))
 
 # Class: obo:OGMS_0000063 (disease course)
 
@@ -6544,11 +6491,11 @@ AnnotationAssertion(obo:IAO_0000116 obo:OGMS_0000063 "Why isn't 'disease course'
 
 APC")
 SubClassOf(obo:OGMS_0000063 ObjectIntersectionOf(ObjectSomeValuesFrom(obo:BFO_0000055 obo:OGMS_0000031) ObjectAllValuesFrom(obo:BFO_0000055 obo:OGMS_0000031)))
-SubClassOf(obo:OGMS_0000063 ObjectSomeValuesFrom(obo:BFO_0000057 obo:OGMS_0000087))
+SubClassOf(obo:OGMS_0000063 ObjectSomeValuesFrom(obo:RO_0000057 obo:OGMS_0000087))
 
 # Class: obo:OGMS_0000073 (diagnosis)
 
-SubClassOf(obo:OGMS_0000073 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:COB_0000022 ObjectSomeValuesFrom(obo:BFO_0000087 obo:OBI_0000093) ObjectSomeValuesFrom(obo:BFO_0000158 obo:OGMS_0000031))))
+SubClassOf(obo:OGMS_0000073 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:COB_0000022 ObjectSomeValuesFrom(obo:RO_0000053 obo:OGMS_0000031) ObjectSomeValuesFrom(obo:RO_0000087 obo:OBI_0000093))))
 
 # Class: obo:OGMS_0000087 (extended organism)
 
