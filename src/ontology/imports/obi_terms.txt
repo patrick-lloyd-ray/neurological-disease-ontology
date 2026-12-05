@@ -10,5 +10,3 @@ OBI:0001909 ## conclusion based on data
 OBI:0000011 ## planned process
 OBI:0000116 ## worker role
 OBI:0000207 ## health care provider role
-OBI:0000070 ## assay
-OBI:0000938 ## categorical measurement datum

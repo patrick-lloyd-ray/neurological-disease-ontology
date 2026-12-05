@@ -10,4 +10,10 @@
     <uri name="http://purl.obolibrary.org/obo/nd/imports/ro_import.owl" uri="imports/ro_import.owl" />
     <uri name="http://purl.obolibrary.org/obo/nd/imports/uberon_import.owl" uri="imports/uberon_import.owl" />
   </group>
+  <group id="mspd-catalog" prefer="public">
+    <uri name="http://purl.obolibrary.org/obo/mspd/imports/bfo_import.owl" uri="mspd-imports/bfo_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/mspd/imports/iao_import.owl" uri="mspd-imports/iao_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/mspd/imports/obi_import.owl" uri="mspd-imports/obi_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/mspd/imports/ro_import.owl" uri="mspd-imports/ro_import.owl" />
+  </group>
 </catalog>

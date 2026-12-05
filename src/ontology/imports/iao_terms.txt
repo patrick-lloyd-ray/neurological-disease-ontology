@@ -1,3 +1,0 @@
-IAO:0000032 ## scalar measurement datum
-IAO:0000109 ## measurement datum
-IAO:0000416 ## time measurement datum
