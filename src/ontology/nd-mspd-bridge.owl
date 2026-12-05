@@ -1,2 +1,26 @@
+Prefix(obo:=<http://purl.obolibrary.org/obo/>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
-Ontology(<http://purl.obolibrary.org/obo/nd/nd-mspd-bridge.owl>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(dcterms:=<http://purl.org/dc/terms/>)
+
+Ontology(<http://purl.obolibrary.org/obo/nd/nd-mspd-bridge.owl>
+Annotation(dcterms:title "Axioms linking the Neurological Disease Ontology and the Multiple Sclerosis Patient Data Ontology")
+Annotation(rdfs:comment "Used only when building nd-mspd.owl. Neither ND nor MSPD imports this file, so each stays independent of the other.")
+
+Declaration(Class(obo:MSPD_0004000))
+Declaration(Class(obo:OGMS_0000087))
+Declaration(Class(obo:OBI_0000093))
+Declaration(ObjectProperty(obo:RO_0000087))
+
+# MSPD 'patient' is defined as "an extended organism that bears the patient role".
+SubClassOf(obo:MSPD_0004000 obo:OGMS_0000087)
+SubClassOf(obo:MSPD_0004000 ObjectSomeValuesFrom(obo:RO_0000087 obo:OBI_0000093))
+
+# Pointers from MSPD assays to the ND classes they concern. These are
+# annotations, not logical axioms: each assay records whether a diagnosis was
+# made, so it does not imply that the disease or the diagnosis exists.
+AnnotationAssertion(rdfs:seeAlso obo:MSPD_0000051 obo:ND_0001065)
+AnnotationAssertion(rdfs:seeAlso obo:MSPD_0000052 obo:ND_0001065)
+AnnotationAssertion(rdfs:seeAlso obo:MSPD_0000052 obo:ND_0001155)
+AnnotationAssertion(rdfs:seeAlso obo:MSPD_0000062 obo:ND_0000033)
+)

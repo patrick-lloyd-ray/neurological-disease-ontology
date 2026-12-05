@@ -67,9 +67,8 @@ src/patterns/pattern_owl_seed.txt
 src/patterns/all_pattern_terms.txt
 
 # End of ODK-managed rules
+# End ODK-managed rules
 
-
-
-
-
-
+# MSPD build outputs (see src/ontology/nd.Makefile)
+src/ontology/mspd.owl
+src/ontology/nd-mspd.owl
