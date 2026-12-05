@@ -41,6 +41,7 @@ If you are interested in participating in the development of ND, please send an 
 Declaration(Class(obo:BFO_0000028))
 Declaration(Class(obo:BFO_0000141))
 Declaration(Class(obo:CHEBI_33708))
+Declaration(Class(obo:COB_0000022))
 Declaration(Class(obo:IAO_0000005))
 Declaration(Class(obo:IAO_0000007))
 Declaration(Class(obo:IAO_0000033))
@@ -540,7 +541,6 @@ Declaration(Class(obo:ND_0008061))
 Declaration(Class(obo:ND_0008062))
 Declaration(Class(obo:ND_0008063))
 Declaration(Class(obo:OBI_0000093))
-Declaration(Class(obo:OBI_0100026))
 Declaration(Class(obo:OGMS_0000014))
 Declaration(Class(obo:OGMS_0000015))
 Declaration(Class(obo:OGMS_0000017))
@@ -570,10 +570,8 @@ Declaration(ObjectProperty(obo:BFO_0000051))
 Declaration(ObjectProperty(obo:BFO_0000052))
 Declaration(ObjectProperty(obo:BFO_0000054))
 Declaration(ObjectProperty(obo:BFO_0000055))
-Declaration(ObjectProperty(obo:BFO_0000056))
 Declaration(ObjectProperty(obo:BFO_0000057))
 Declaration(ObjectProperty(obo:BFO_0000066))
-Declaration(ObjectProperty(obo:BFO_0000082))
 Declaration(ObjectProperty(obo:BFO_0000087))
 Declaration(ObjectProperty(obo:BFO_0000110))
 Declaration(ObjectProperty(obo:BFO_0000113))
@@ -689,12 +687,6 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000054 obo:bfo.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000055 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000055 obo:bfo.owl)
 
-# Object Property: obo:BFO_0000056 (obo:BFO_0000056)
-
-AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000056 obo:obi.owl)
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000056 obo:bfo.owl)
-EquivalentObjectProperties(obo:BFO_0000056 obo:RO_0000056)
-
 # Object Property: obo:BFO_0000057 (obo:BFO_0000057)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000057 obo:obi.owl)
@@ -703,12 +695,6 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000057 obo:bfo.owl)
 # Object Property: obo:BFO_0000066 (occurs in)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000066 obo:bfo.owl)
-
-# Object Property: obo:BFO_0000082 (obo:BFO_0000082)
-
-AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000082 obo:obi.owl)
-AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000082 obo:bfo.owl)
-EquivalentObjectProperties(obo:BFO_0000082 obo:RO_0001025)
 
 # Object Property: obo:BFO_0000087 (obo:BFO_0000087)
 
@@ -2912,7 +2898,7 @@ AnnotationAssertion(obo:IAO_0000119 obo:ND_0000151 "http://neurolex.org/wiki/Cat
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000151 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12696")
 AnnotationAssertion(rdfs:comment obo:ND_0000151 "There have been many more subtypes of tauopathy than the two that are included in NIF-Dysfunction.  These additional tauopathies should probably be added to ND.")
 AnnotationAssertion(rdfs:label obo:ND_0000151 "tauopathy")
-EquivalentClasses(obo:ND_0000151 ObjectIntersectionOf(obo:ND_0000113 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005502 ObjectSomeValuesFrom(obo:BFO_0000082 obo:UBERON_0000955))) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006023)))
+EquivalentClasses(obo:ND_0000151 ObjectIntersectionOf(obo:ND_0000113 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005502 ObjectSomeValuesFrom(obo:RO_0001025 obo:UBERON_0000955))) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006023)))
 SubClassOf(obo:ND_0000151 obo:ND_0000113)
 
 # Class: obo:ND_0000152 (Alzheimers disease)
@@ -2931,7 +2917,7 @@ AnnotationAssertion(obo:IAO_0000119 obo:ND_0000152 "http://www.ninds.nih.gov/dis
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000152 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_2092")
 AnnotationAssertion(rdfs:comment obo:ND_0000152 "an age-related, non-reversible brain disorder that develops over a period of years. Initially, people experience memory loss and confusion, which may be mistaken for the kinds of memory changes that are sometimes associated with normal aging. However, the symptoms of AD gradually lead to behavior and personality changes, a decline in cognitive abilities such as decision-making and language skills, and problems recognizing family and friends. AD ultimately leads to a severe loss of mental function.")
 AnnotationAssertion(rdfs:label obo:ND_0000152 "Alzheimers disease")
-EquivalentClasses(obo:ND_0000152 ObjectIntersectionOf(obo:ND_0000186 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005500 ObjectSomeValuesFrom(obo:BFO_0000082 obo:UBERON_0000955))) ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005502 ObjectSomeValuesFrom(obo:BFO_0000082 obo:UBERON_0000955))) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectAllValuesFrom(obo:BFO_0000054 ObjectUnionOf(obo:ND_0006007 obo:ND_0006008))))
+EquivalentClasses(obo:ND_0000152 ObjectIntersectionOf(obo:ND_0000186 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005500 ObjectSomeValuesFrom(obo:RO_0001025 obo:UBERON_0000955))) ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005502 ObjectSomeValuesFrom(obo:RO_0001025 obo:UBERON_0000955))) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectAllValuesFrom(obo:BFO_0000054 ObjectUnionOf(obo:ND_0006007 obo:ND_0006008))))
 SubClassOf(obo:ND_0000152 obo:ND_0000186)
 
 # Class: obo:ND_0000153 (semantic aphasia)
@@ -3105,7 +3091,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:ND_0000167 "Frontotemporal dementia is a
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000167 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000167 "FTD")
 AnnotationAssertion(rdfs:label obo:ND_0000167 "frontotemporal dementia")
-EquivalentClasses(obo:ND_0000167 ObjectIntersectionOf(obo:ND_0000151 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005502 ObjectSomeValuesFrom(obo:BFO_0000082 obo:UBERON_0016525))) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006020)))
+EquivalentClasses(obo:ND_0000167 ObjectIntersectionOf(obo:ND_0000151 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005502 ObjectSomeValuesFrom(obo:RO_0001025 obo:UBERON_0016525))) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006020)))
 SubClassOf(obo:ND_0000167 obo:ND_0000151)
 
 # Class: obo:ND_0000168 (Parkinson dementia)
@@ -3343,7 +3329,7 @@ http://en.wikipedia.org/wiki/Amyloidosis
 
 UPDATE [01/14/2014]: Discussions about this issue have led to the proposal that 'amyloidopathy' be retained as a neurological disease specific term while 'amyloidosis' (which amyloidopathy is a subclass of) should be used as a general term for diseases that involve abnormal deposition of amyloid in any region of the body. A compelling reason for this decision is that the term 'amyloid' is historically applied loosely in the medical literature. For example, at least 24 proteins have been identified as constituents in amyloids and, in most cases, amyloid is not the primary protein constituent.")
 AnnotationAssertion(rdfs:label obo:ND_0000186 "amyloidopathy")
-EquivalentClasses(obo:ND_0000186 ObjectIntersectionOf(obo:ND_0000113 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005504 ObjectSomeValuesFrom(obo:BFO_0000082 obo:UBERON_0000955)))))
+EquivalentClasses(obo:ND_0000186 ObjectIntersectionOf(obo:ND_0000113 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005504 ObjectSomeValuesFrom(obo:RO_0001025 obo:UBERON_0000955)))))
 SubClassOf(obo:ND_0000186 obo:ND_0000113)
 
 # Class: obo:ND_0000187 (FTD caused by CHMP2B mutations)
@@ -4002,7 +3988,7 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0001070 "Mark Jensen")
 AnnotationAssertion(obo:IAO_0000232 obo:ND_0001070 "Change entity URI")
 AnnotationAssertion(rdfs:label obo:ND_0001070 "diagnosis of secondary progressive multiple sclerosis")
 SubClassOf(obo:ND_0001070 obo:ND_0001065)
-SubClassOf(obo:ND_0001070 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OBI_0100026 ObjectSomeValuesFrom(obo:BFO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006051))) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
+SubClassOf(obo:ND_0001070 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:COB_0000022 ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006051))))))
 
 # Class: obo:ND_0001071 (diagnosis of primary progressive multiple sclerosis)
 
@@ -4014,7 +4000,7 @@ AnnotationAssertion(obo:IAO_0000232 obo:ND_0001071 "Change entity URI")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0001071 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12516")
 AnnotationAssertion(rdfs:label obo:ND_0001071 "diagnosis of primary progressive multiple sclerosis")
 SubClassOf(obo:ND_0001071 obo:ND_0001065)
-SubClassOf(obo:ND_0001071 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000056 obo:ND_0000202) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000032) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
+SubClassOf(obo:ND_0001071 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000032) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000056 obo:ND_0000202))))
 
 # Class: obo:ND_0001072 (diagnosis of relapsing remitting multiple sclerosis)
 
@@ -4025,7 +4011,7 @@ AnnotationAssertion(obo:IAO_0000232 obo:ND_0001072 "Change entity URI")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0001072 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518")
 AnnotationAssertion(rdfs:label obo:ND_0001072 "diagnosis of relapsing remitting multiple sclerosis")
 SubClassOf(obo:ND_0001072 obo:ND_0001065)
-SubClassOf(obo:ND_0001072 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006054))) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
+SubClassOf(obo:ND_0001072 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503) ObjectSomeValuesFrom(obo:RO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006054))))))
 
 # Class: obo:ND_0001073 (diagnosis of transverse myelitis)
 
@@ -6535,12 +6521,6 @@ SubClassOf(obo:ND_0008063 obo:ND_0008034)
 AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000093 obo:IAO_0000120)
 AnnotationAssertion(obo:IAO_0000412 obo:OBI_0000093 obo:obi.owl)
 
-# Class: obo:OBI_0100026 (obsolete organism)
-
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0100026 obo:IAO_0000121)
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0100026 obo:IAO_0000122)
-AnnotationAssertion(obo:IAO_0000412 obo:OBI_0100026 obo:obi.owl)
-
 # Class: obo:OGMS_0000045 (disorder)
 
 AnnotationAssertion(obo:IAO_0000117 obo:OGMS_0000045 "Alexander P. Cox")
@@ -6568,7 +6548,7 @@ SubClassOf(obo:OGMS_0000063 ObjectSomeValuesFrom(obo:BFO_0000057 obo:OGMS_000008
 
 # Class: obo:OGMS_0000073 (diagnosis)
 
-SubClassOf(obo:OGMS_0000073 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OBI_0100026 ObjectSomeValuesFrom(obo:BFO_0000087 obo:OBI_0000093) ObjectSomeValuesFrom(obo:BFO_0000158 obo:OGMS_0000031))))
+SubClassOf(obo:OGMS_0000073 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:COB_0000022 ObjectSomeValuesFrom(obo:BFO_0000087 obo:OBI_0000093) ObjectSomeValuesFrom(obo:BFO_0000158 obo:OGMS_0000031))))
 
 # Class: obo:OGMS_0000087 (extended organism)
 
