@@ -1773,8 +1773,8 @@ SubClassOf(obo:ND_0000059 obo:ND_0000058)
 # Class: obo:ND_0000060 (type B Niemann-Pick disease)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000060 "An allelic disorder of TYPE A NIEMANN-PICK DISEASE, a late-onset form. It is also caused by mutation in SPHINGOMYELIN PHOSPHODIESTERASE but clinical signs involve only visceral organs (non-neuropathic type) (MeSH).")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000060 "http://neurolex.org/wiki/Category:Niemann-Pick_Disease,_Type_B")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000060 "Alexander P. Cox")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000060 "http://neurolex.org/wiki/Category:Niemann-Pick_Disease,_Type_B")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000060 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12540")
 AnnotationAssertion(rdfs:label obo:ND_0000060 "type B Niemann-Pick disease")
 SubClassOf(obo:ND_0000060 obo:ND_0000058)
@@ -5543,6 +5543,7 @@ Aggregates of proteins may arise from several mechanisms and may be classified i
 Source: http://www.aapsj.org/view.asp?art=aapsj080366")
 AnnotationAssertion(rdfs:label obo:ND_0006003 "protein aggregation")
 EquivalentClasses(obo:ND_0006003 ObjectIntersectionOf(obo:OGMS_0000061 ObjectSomeValuesFrom(obo:BFO_0000057 obo:ND_0005018)))
+SubClassOf(obo:ND_0006003 obo:OGMS_0000061)
 
 # Class: obo:ND_0006004 (tau protein aggregation)
 
