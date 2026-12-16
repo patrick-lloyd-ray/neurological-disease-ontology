@@ -1186,12 +1186,13 @@ SubClassOf(obo:ND_0000014 obo:ND_0000007)
 
 # Class: obo:ND_0000015 (Adie syndrome)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000015 "Adie syndrome, sometimes known as Holmes-Adie's syndrome or Adie's Tonic Pupil, is a neurological disorder characterized by a tonically dilated pupil. It is named after the British neurologist William John Adie. It is caused by damage to the postganglionic fibers of the parasympathetic innervation of the eye, usually by a viral or bacterial infection which causes inflammation, and affects the pupil of the eye and the autonomic nervous system.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000015 "An autonomic nervous system disorder characterized by a tonic pupil with a reduced response to light and diminished or absent deep tendon reflexes.")
+AnnotationAssertion(rdfs:comment obo:ND_0000015 "Adie syndrome, sometimes known as Holmes-Adie's syndrome or Adie's Tonic Pupil, is a neurological disorder characterized by a tonically dilated pupil. It is named after the British neurologist William John Adie. It is caused by damage to the postganglionic fibers of the parasympathetic innervation of the eye, usually by a viral or bacterial infection which causes inflammation, and affects the pupil of the eye and the autonomic nervous system.
 
 Adie syndrome presents with three hallmark symptoms, namely at least one abnormally dilated pupil (mydriasis) which does not constrict in response to light, loss of deep tendon reflexes and diaphoresis (excessive sweating). Other signs may include hyperopia due to accommodative paresis, photophobia and difficulty reading.
 
 Holmes-Adie syndrome is thought to be the result of a viral or bacterial infection that causes inflammation and damage to neurons in the ciliary ganglion, an area of the brain that controls eye movements, and the spinal ganglion, an area of the brain involved in the response of the autonomic nervous system.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000015 "a neurological disorder affecting the pupil of the eye and the autonomic nervous system.  It is characterized by one eye with a pupil that is larger than normal and constricts slowly in bright light  (tonic pupil), along with the absence of deep tendon reflexes, usually in the Achilles tendon.")
+AnnotationAssertion(rdfs:comment obo:ND_0000015 "a neurological disorder affecting the pupil of the eye and the autonomic nervous system.  It is characterized by one eye with a pupil that is larger than normal and constricts slowly in bright light  (tonic pupil), along with the absence of deep tendon reflexes, usually in the Achilles tendon.")
 AnnotationAssertion(obo:IAO_0000116 obo:ND_0000015 "syndrome, disorder, or disease?")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000015 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000015 "Adie's pupil")
@@ -1200,6 +1201,7 @@ AnnotationAssertion(obo:IAO_0000118 obo:ND_0000015 "HAS")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000015 "Holmes-Adie syndrome")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000015 "http://en.wikipedia.org/wiki/Holmes-Adie_syndrome")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000015 "http://www.ninds.nih.gov/disorders/holmes_adie/holmes_adie.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000015 "https://www.ncbi.nlm.nih.gov/books/NBK531471/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000015 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12581")
 AnnotationAssertion(rdfs:label obo:ND_0000015 "Adie syndrome")
 SubClassOf(obo:ND_0000015 obo:ND_0000007)
@@ -1220,11 +1222,13 @@ SubClassOf(obo:ND_0000016 obo:ND_0000007)
 
 # Class: obo:ND_0000017 (familial dysautonomia)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000017 "Familial dysautonomia (FD, sometimes called Riley–Day syndrome[1]) is a disorder of the autonomic nervous system which affects the development and survival of sensory, sympathetic and some parasympathetic neurons in the autonomic and sensory nervous system resulting in variable symptoms including: insensitivity to pain, inability to produce tears, poor growth, and labile blood pressure (episodic hypertension and postural hypotension). People with FD have frequent vomiting crises, pneumonia, problems with speech and movement, difficulty swallowing, inappropriate perception of heat, pain, and taste, as well as unstable blood pressure and gastrointestinal dysmotility. FD does not affect intelligence. Originally reported by Conrad Milton Riley and Richard Lawrence Day in 1949,[2] FD is one example of a group of disorders known as hereditary sensory and autonomic neuropathies HSAN.[3] All HSAN are characterized by widespread sensory dysfunction and variable autonomic dysfunction caused by incomplete development of sensory and autonomic neurons. The disorders are believed to be genetically distinct from each other. FD is seen almost exclusively in Ashkenazi Jews and is inherited in an autosomal recessive fashion.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000017 "a disorder of autonomic nervous system (ANS) function. Most physicians view dysautonomia in terms of failure of the sympathetic or parasympathetic components of the ANS, but dysautonomia involving excessive ANS activities also can occur. Dysautonomia can be local, as in reflex sympathetic dystrophy, or generalized, as in pure autonomic failure. It can be acute and reversible, as in Guillain-Barre syndrome, or chronic and progressive. Several common conditions such as diabetes and alcoholism can include dysautonomia. Dysautonomia also can occur as a primary condition or in association with degenerative neurological diseases such as Parkinson's disease.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000017 "An autosomal recessive sensory and autonomic neuropathy caused by pathogenic ELP1 variants that impair the development and function of sensory and autonomic neurons.")
+AnnotationAssertion(rdfs:comment obo:ND_0000017 "Familial dysautonomia (FD, sometimes called Riley–Day syndrome[1]) is a disorder of the autonomic nervous system which affects the development and survival of sensory, sympathetic and some parasympathetic neurons in the autonomic and sensory nervous system resulting in variable symptoms including: insensitivity to pain, inability to produce tears, poor growth, and labile blood pressure (episodic hypertension and postural hypotension). People with FD have frequent vomiting crises, pneumonia, problems with speech and movement, difficulty swallowing, inappropriate perception of heat, pain, and taste, as well as unstable blood pressure and gastrointestinal dysmotility. FD does not affect intelligence. Originally reported by Conrad Milton Riley and Richard Lawrence Day in 1949,[2] FD is one example of a group of disorders known as hereditary sensory and autonomic neuropathies HSAN.[3] All HSAN are characterized by widespread sensory dysfunction and variable autonomic dysfunction caused by incomplete development of sensory and autonomic neurons. The disorders are believed to be genetically distinct from each other. FD is seen almost exclusively in Ashkenazi Jews and is inherited in an autosomal recessive fashion.")
+AnnotationAssertion(rdfs:comment obo:ND_0000017 "a disorder of autonomic nervous system (ANS) function. Most physicians view dysautonomia in terms of failure of the sympathetic or parasympathetic components of the ANS, but dysautonomia involving excessive ANS activities also can occur. Dysautonomia can be local, as in reflex sympathetic dystrophy, or generalized, as in pure autonomic failure. It can be acute and reversible, as in Guillain-Barre syndrome, or chronic and progressive. Several common conditions such as diabetes and alcoholism can include dysautonomia. Dysautonomia also can occur as a primary condition or in association with degenerative neurological diseases such as Parkinson's disease.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000017 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000017 "http://en.wikipedia.org/wiki/Familial_dysautonomia")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000017 "http://www.ninds.nih.gov/disorders/dysautonomia/dysautonomia.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000017 "https://www.ncbi.nlm.nih.gov/books/NBK1180/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000017 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12561")
 AnnotationAssertion(rdfs:comment obo:ND_0000017 "There is conflict between labeling familial dysautonomia as a disease or as a disorder.")
 AnnotationAssertion(rdfs:label obo:ND_0000017 "familial dysautonomia")
@@ -1294,11 +1298,13 @@ SubClassOf(obo:ND_0000022 obo:ND_0000007)
 
 # Class: obo:ND_0000023 (Charcot-Marie tooth disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000023 "Charcot–Marie–Tooth disease (CMT), known also as Morbus Charcot-Marie-Tooth, Charcot-Marie-Tooth neuropathy, hereditary motor and sensory neuropathy (HMSN), hereditary sensorimotor neuropathy (HSMN), or peroneal muscular atrophy, is an inherited disorder of nerves (neuropathy) that takes different forms. It is characterized by loss of muscle tissue and touch sensation, predominantly in the feet and legs but also in the hands and arms in the advanced stages of disease. Currently incurable, this disease is one of the most common inherited neurological disorders.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000023 "one of the most common inherited neurological disorders, affecting approximately 1 in 2,500 people in the United States.  CMT,  also known as hereditary motor and sensory neuropathy (HMSN) or peroneal muscular atrophy, comprises a group of disorders caused by mutations in genes that affect the normal function of the peripheral nerves.  The peripheral nerves lie outside the brain and spinal cord and supply the muscles and sensory organs in the limbs.  A typical feature includes weakness of the foot and lower leg muscles, which may result in foot drop and a high-stepped gait with frequent tripping or falls. Foot deformities, such as high arches and hammertoes (a condition in which the middle joint of a toe bends upwards), are also characteristic due to weakness of the small muscles in the feet.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000023 "A group of inherited peripheral neuropathies characterized by chronic motor and sensory dysfunction, typically with distal muscle weakness and sensory loss.")
+AnnotationAssertion(rdfs:comment obo:ND_0000023 "Charcot–Marie–Tooth disease (CMT), known also as Morbus Charcot-Marie-Tooth, Charcot-Marie-Tooth neuropathy, hereditary motor and sensory neuropathy (HMSN), hereditary sensorimotor neuropathy (HSMN), or peroneal muscular atrophy, is an inherited disorder of nerves (neuropathy) that takes different forms. It is characterized by loss of muscle tissue and touch sensation, predominantly in the feet and legs but also in the hands and arms in the advanced stages of disease. Currently incurable, this disease is one of the most common inherited neurological disorders.")
+AnnotationAssertion(rdfs:comment obo:ND_0000023 "one of the most common inherited neurological disorders, affecting approximately 1 in 2,500 people in the United States.  CMT,  also known as hereditary motor and sensory neuropathy (HMSN) or peroneal muscular atrophy, comprises a group of disorders caused by mutations in genes that affect the normal function of the peripheral nerves.  The peripheral nerves lie outside the brain and spinal cord and supply the muscles and sensory organs in the limbs.  A typical feature includes weakness of the foot and lower leg muscles, which may result in foot drop and a high-stepped gait with frequent tripping or falls. Foot deformities, such as high arches and hammertoes (a condition in which the middle joint of a toe bends upwards), are also characteristic due to weakness of the small muscles in the feet.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000023 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000023 "http://en.wikipedia.org/wiki/Charcot%E2%80%93Marie%E2%80%93Tooth_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000023 "http://www.ninds.nih.gov/disorders/charcot_marie_tooth/charcot_marie_tooth.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000023 "https://www.ncbi.nlm.nih.gov/books/NBK1358/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000023 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#nlx_dys_100316")
 AnnotationAssertion(rdfs:label obo:ND_0000023 "Charcot-Marie tooth disease")
 SubClassOf(obo:ND_0000023 obo:ND_0000003)
@@ -1441,16 +1447,18 @@ SubClassOf(obo:ND_0000036 obo:ND_0000033)
 
 # Class: obo:ND_0000037 (neuromyelitis optica)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000037 "Neuromyelitis optica (NMO), also known as Devic's disease or Devic's syndrome, is an autoimmune, inflammatory disorder in which a person's own immune system attacks the optic nerves and spinal cord. This produces an inflammation of the optic nerve (optic neuritis) and the spinal cord (myelitis). Although inflammation may also affect the brain, the lesions are different from those observed in the related condition multiple sclerosis (MS). Spinal cord lesions lead to varying degrees of weakness or paralysis in the legs or arms, loss of sensation (including blindness), and/or bladder and bowel dysfunction.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000037 "An inflammatory demyelinating disease of the central nervous system that classically presents with optic neuritis and myelitis.")
+AnnotationAssertion(rdfs:comment obo:ND_0000037 "Neuromyelitis optica (NMO), also known as Devic's disease or Devic's syndrome, is an autoimmune, inflammatory disorder in which a person's own immune system attacks the optic nerves and spinal cord. This produces an inflammation of the optic nerve (optic neuritis) and the spinal cord (myelitis). Although inflammation may also affect the brain, the lesions are different from those observed in the related condition multiple sclerosis (MS). Spinal cord lesions lead to varying degrees of weakness or paralysis in the legs or arms, loss of sensation (including blindness), and/or bladder and bowel dysfunction.
 
 Devic's disease is a rare disorder which resembles MS in several ways, but requires a different course of treatment for optimal results. NMO has also been suggested to be a variant form of acute disseminated encephalomyelitis. The likely target of the autoimmune attack at least in some patients with NMO has been identified; it is a protein of the nervous system cells called aquaporin 4.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000037 "an uncommon disease syndrome of the central nervous system (CNS) that affects the optic nerves and spinal cord. Individuals with NMO develop optic neuritis, which causes pain in the eye and vision loss, and transverse myelitis, which causes weakness, numbness, and sometimes paralysis of the arms and legs, along with sensory disturbances and loss of bladder and bowel control. NMO leads to loss of myelin, which is a fatty substance that surrounds nerve fibers and helps nerve signals move from cell to cell. The syndrome can also damage nerve fibers and leave areas of broken-down tissue. In the disease process of NMO, for reasons that aren't yet clear, immune system cells and antibodies attack and destroy myelin cells in the optic nerves and the spinal cord.")
+AnnotationAssertion(rdfs:comment obo:ND_0000037 "an uncommon disease syndrome of the central nervous system (CNS) that affects the optic nerves and spinal cord. Individuals with NMO develop optic neuritis, which causes pain in the eye and vision loss, and transverse myelitis, which causes weakness, numbness, and sometimes paralysis of the arms and legs, along with sensory disturbances and loss of bladder and bowel control. NMO leads to loss of myelin, which is a fatty substance that surrounds nerve fibers and helps nerve signals move from cell to cell. The syndrome can also damage nerve fibers and leave areas of broken-down tissue. In the disease process of NMO, for reasons that aren't yet clear, immune system cells and antibodies attack and destroy myelin cells in the optic nerves and the spinal cord.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000037 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000037 "Devic's Disease")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000037 "Devic's Syndrome")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000037 "NMO")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000037 "http://en.wikipedia.org/wiki/Neuromyelitis_optica")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000037 "http://www.ninds.nih.gov/disorders/neuromyelitis_optica/neuromyelitis_optica.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000037 "https://www.neurology.org/doi/10.1212/WNL.0000000000001729")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000037 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12519")
 AnnotationAssertion(rdfs:comment obo:ND_0000037 "Neuromyelitis optica is an autoimmune, inflammatory disease in which an organism's immune system attacks the optic nerves and spinal cord, casuing inflammation of the optic nerve (optic neuritis) and the spinal cord (myelitis). Although inflammation may also affect the brain, the lesions are different from those observed in the related condition multiple sclerosis.")
 AnnotationAssertion(rdfs:label obo:ND_0000037 "neuromyelitis optica")
@@ -1539,14 +1547,15 @@ SubClassOf(obo:ND_0000042 obo:ND_0000156)
 
 # Class: obo:ND_0000043 (adrenoleukodystrophy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000043 "Adrenoleukodystrophy (ALD, also called Siemerling-Creutzfeldt Disease or Schilder's disease) is a rare, inherited disorder that leads to progressive brain damage, failure of the adrenal glands and eventually death. ALD is a disease in a group of genetic disorders called leukodystrophies. Adrenoleukodystrophy progressively damages the myelin sheath, a complex fatty neural tissue that insulates many nerves of the central and peripheral nervous systems. Without functional myelin, nerves are unable to aid in the conduction of an impulse, which leads to increasing disability.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000043 "An X-linked disorder caused by pathogenic ABCD1 variants, with accumulation of very-long-chain fatty acids and variable involvement of the nervous system and adrenal cortex.")
+AnnotationAssertion(rdfs:comment obo:ND_0000043 "Adrenoleukodystrophy (ALD, also called Siemerling-Creutzfeldt Disease or Schilder's disease) is a rare, inherited disorder that leads to progressive brain damage, failure of the adrenal glands and eventually death. ALD is a disease in a group of genetic disorders called leukodystrophies. Adrenoleukodystrophy progressively damages the myelin sheath, a complex fatty neural tissue that insulates many nerves of the central and peripheral nervous systems. Without functional myelin, nerves are unable to aid in the conduction of an impulse, which leads to increasing disability.
 
 There are several different types of the disease which can be inherited, but the most common form is an X-linked condition. X-linked ALD primarily affects males, but about one in five women with the disease gene develop some symptoms. Adrenomyeloneuropathy is a less-severe form of ALD, with onset of symptoms occurring in adolescence or adulthood. This form does not include cerebral involvement, and should be included in the differential diagnosis of all males with adrenal insufficiency. Although they share a similar name, X-linked ALD and neonatal adrenoleukodystrophy (NALD), a peroxisome biogenesis disorder, are completely different diseases.
 
 Patients with X-linked ALD have defects in the ATP-binding cassette, sub-family D (ALD), member 1 transporter protein, which is encoded by the ABCD1 gene. The ABCD1 (aka ALDP) protein is indirectly involved in the breakdown of very long-chain fatty acids (VLCFAs) found in the normal diet. Lack of this protein can give rise to an over-accumulation of VLCFAs which can lead to damage to the brain, adrenal gland, and peripheral nervous system.
 
 Although this disorder affects the growth and/or development of myelin, leukodystrophies are different from demyelinating disorders such as multiple sclerosis where myelin is formed normally but is lost by immunologic dysfunction or for other reasons.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000043 "one of a group of genetic disorders called the leukodystrophies that cause damage to the myelin sheath, an insulating membrane that surrounds nerve cells in the brain. People with ALD accumulate high levels of saturated, very long chain fatty acids (VLCFA) in the brain and adrenal cortex because they do not produce the enzyme that breaks down these fatty acids in the normal manner. The loss of myelin and the progressive dysfunction of the adrenal gland are the primary characteristics of ALD. ALD has two subtypes. The most common is the X-linked form (X-ALD), which involves an abnormal gene located on the X-chromosome. Women have two X-chromosomes and are the carriers of the disease, but since men only have one X-chromosome and lack the protective effect of the extra X-chromosome, they are more severely affected. Onset of X-ALD can occur in childhood or in adulthood. The childhood form is the most severe, with onset between ages 4 and 10. The most common symptoms are usually behavioral changes such as abnormal withdrawal or aggression, poor memory, and poor school performance. Other symptoms include visual loss, learning disabilities, seizures, poorly articulated speech, difficulty swallowing, deafness, disturbances of gait and coordination, fatigue, intermittent vomiting, increased skin pigmentation, and progressive dementia. In the milder adult-onset form, which typically begins between ages 21 and 35, symptoms may include progressive stiffness, weakness or paralysis of the lower limbs, and ataxia. Although adult-onset ALD progresses more slowly than the classic childhood form, it can also result in deterioration of brain function. A mild form of ALD is occasionally seen in women who are carriers of the disorder.")
+AnnotationAssertion(rdfs:comment obo:ND_0000043 "one of a group of genetic disorders called the leukodystrophies that cause damage to the myelin sheath, an insulating membrane that surrounds nerve cells in the brain. People with ALD accumulate high levels of saturated, very long chain fatty acids (VLCFA) in the brain and adrenal cortex because they do not produce the enzyme that breaks down these fatty acids in the normal manner. The loss of myelin and the progressive dysfunction of the adrenal gland are the primary characteristics of ALD. ALD has two subtypes. The most common is the X-linked form (X-ALD), which involves an abnormal gene located on the X-chromosome. Women have two X-chromosomes and are the carriers of the disease, but since men only have one X-chromosome and lack the protective effect of the extra X-chromosome, they are more severely affected. Onset of X-ALD can occur in childhood or in adulthood. The childhood form is the most severe, with onset between ages 4 and 10. The most common symptoms are usually behavioral changes such as abnormal withdrawal or aggression, poor memory, and poor school performance. Other symptoms include visual loss, learning disabilities, seizures, poorly articulated speech, difficulty swallowing, deafness, disturbances of gait and coordination, fatigue, intermittent vomiting, increased skin pigmentation, and progressive dementia. In the milder adult-onset form, which typically begins between ages 21 and 35, symptoms may include progressive stiffness, weakness or paralysis of the lower limbs, and ataxia. Although adult-onset ALD progresses more slowly than the classic childhood form, it can also result in deterioration of brain function. A mild form of ALD is occasionally seen in women who are carriers of the disorder.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000043 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000043 "ALD")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000043 "Schilder's disease")
@@ -1555,30 +1564,35 @@ AnnotationAssertion(obo:IAO_0000118 obo:ND_0000043 "X-linked ALD")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000043 "X-linked adrenoleukodystrophy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000043 "http://en.wikipedia.org/wiki/X-linked_adrenoleukodystrophy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000043 "http://www.ninds.nih.gov/disorders/adrenoleukodystrophy/adrenoleukodystrophy.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000043 "https://www.ncbi.nlm.nih.gov/books/NBK1315/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000043 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12527")
 AnnotationAssertion(rdfs:label obo:ND_0000043 "adrenoleukodystrophy")
 SubClassOf(obo:ND_0000043 obo:ND_0002022)
 
 # Class: obo:ND_0000044 (Alexander disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000044 "Alexander disease is a slowly progressing and fatal neurodegenerative disease. It is a very rare disorder which results from a genetic mutation and mostly affects infants and children, causing developmental delay and changes in physical characteristics.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000044 "one of a group of neurological conditions known as the leukodystrophies, disorders that are the result of abnormalities in myelin, the “white matter” that protects nerve fibers in the brain. Alexander disease is a progressive and usually fatal disease.  The destruction of white matter is accompanied by the formation of Rosenthal fibers, which are abnormal clumps of protein that accumulate in non-neuronal cells of the brain called astrocytes.  Rosenthal fibers are sometimes found in other disorders, but not in the same amount or area of the brain that are featured in Alexander disease.  The infantile form is the most common type of Alexander disease.  It has an onset during the first two years of life.  Usually there are both mental and physical developmental delays, followed by the loss of developmental milestones, an abnormal increase in head size, and seizures. The juvenile form of Alexander disease is less common and has an onset between the ages of two and thirteen.  These children may have excessive vomiting, difficulty swallowing and speaking, poor coordination, and loss of motor control.  Adult-onset forms of Alexander disease are rare, but have been reported.  The symptoms sometimes mimic those of Parkinson’s disease or multiple sclerosis.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000044 "A leukodystrophy caused by pathogenic GFAP variants and characterized by accumulation of Rosenthal fibers in astrocytes.")
+AnnotationAssertion(rdfs:comment obo:ND_0000044 "Alexander disease is a slowly progressing and fatal neurodegenerative disease. It is a very rare disorder which results from a genetic mutation and mostly affects infants and children, causing developmental delay and changes in physical characteristics.")
+AnnotationAssertion(rdfs:comment obo:ND_0000044 "one of a group of neurological conditions known as the leukodystrophies, disorders that are the result of abnormalities in myelin, the “white matter” that protects nerve fibers in the brain. Alexander disease is a progressive and usually fatal disease.  The destruction of white matter is accompanied by the formation of Rosenthal fibers, which are abnormal clumps of protein that accumulate in non-neuronal cells of the brain called astrocytes.  Rosenthal fibers are sometimes found in other disorders, but not in the same amount or area of the brain that are featured in Alexander disease.  The infantile form is the most common type of Alexander disease.  It has an onset during the first two years of life.  Usually there are both mental and physical developmental delays, followed by the loss of developmental milestones, an abnormal increase in head size, and seizures. The juvenile form of Alexander disease is less common and has an onset between the ages of two and thirteen.  These children may have excessive vomiting, difficulty swallowing and speaking, poor coordination, and loss of motor control.  Adult-onset forms of Alexander disease are rare, but have been reported.  The symptoms sometimes mimic those of Parkinson’s disease or multiple sclerosis.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000044 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000044 "http://en.wikipedia.org/wiki/Alexander_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000044 "http://www.ninds.nih.gov/disorders/alexander_disease/alexander_disease.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000044 "https://www.ncbi.nlm.nih.gov/books/NBK1172/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000044 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12528")
 AnnotationAssertion(rdfs:label obo:ND_0000044 "Alexander disease")
 SubClassOf(obo:ND_0000044 obo:ND_0002022)
 
 # Class: obo:ND_0000045 (Canavan disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000045 "Canavan disease, also called Canavan-Van Bogaert-Bertrand disease, aspartoacylase deficiency or aminoacylase 2 deficiency, is an autosomal recessive degenerative disorder that causes progressive damage to nerve cells in the brain. Canavan disease is also one of the most common degenerative cerebreal diseases of infancy. This disease is one of a group of genetic disorders called leukodystrophies.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000045 "An autosomal recessive leukodystrophy in which aspartoacylase deficiency leads to accumulation of N-acetylaspartate and spongy degeneration of the brain.")
+AnnotationAssertion(rdfs:comment obo:ND_0000045 "Canavan disease, also called Canavan-Van Bogaert-Bertrand disease, aspartoacylase deficiency or aminoacylase 2 deficiency, is an autosomal recessive degenerative disorder that causes progressive damage to nerve cells in the brain. Canavan disease is also one of the most common degenerative cerebreal diseases of infancy. This disease is one of a group of genetic disorders called leukodystrophies.
 
 Leukodystrophies are characterized by degeneration of myelin in the phospholipid layer insulating the axon of a neuron. The gene associated with the disorder is located on human chromosome 17.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000045 "one of the most common cerebral degenerative diseases of infancy, is a gene-linked, neurological birth disorder in which the brain degenerates into spongy tissue riddled with microscopic fluid-filled spaces. Canavan disease has been classified as one of a group of genetic disorders known as the leukodystrophies but--unlike most leukodystrophies--both grey and white matter are severely affected in infants with Canavan disease. Recent research has indicated that the cells in the brain responsible for making myelin sheaths, known as oligodendrocytes, cannot proroperly complete this critical developmental task.  Myelin sheaths are the fatty covering that act as insulators around nerve fibers in the brain, as well as providing nutritional support for nerve cells.  In Canavan disease, many oligodendrocytes do not mature  and instead die, leaving nerve cell projections known as axons vulnerable and unable to properly function.")
+AnnotationAssertion(rdfs:comment obo:ND_0000045 "one of the most common cerebral degenerative diseases of infancy, is a gene-linked, neurological birth disorder in which the brain degenerates into spongy tissue riddled with microscopic fluid-filled spaces. Canavan disease has been classified as one of a group of genetic disorders known as the leukodystrophies but--unlike most leukodystrophies--both grey and white matter are severely affected in infants with Canavan disease. Recent research has indicated that the cells in the brain responsible for making myelin sheaths, known as oligodendrocytes, cannot proroperly complete this critical developmental task.  Myelin sheaths are the fatty covering that act as insulators around nerve fibers in the brain, as well as providing nutritional support for nerve cells.  In Canavan disease, many oligodendrocytes do not mature  and instead die, leaving nerve cell projections known as axons vulnerable and unable to properly function.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000045 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000045 "http://en.wikipedia.org/wiki/Canavan_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000045 "http://www.ninds.nih.gov/disorders/canavan/canavan.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000045 "https://www.ncbi.nlm.nih.gov/books/NBK1234/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000045 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12529")
 AnnotationAssertion(rdfs:label obo:ND_0000045 "Canavan disease")
 SubClassOf(obo:ND_0000045 obo:ND_0002022)
@@ -1612,13 +1626,15 @@ SubClassOf(obo:ND_0000048 obo:ND_0000045)
 
 # Class: obo:ND_0000049 (globoid cell leukodystrophy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000049 "Krabbe disease (also known as globoid cell leukodystrophy or galactosylceramide lipidosis) is a rare, often fatal degenerative disorder that affects the myelin sheath of the nervous system. This condition is inherited in an autosomal recessive pattern. The disease is named for the Danish neurologist Knud Haraldsen Krabbe.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000049 "a rare, inherited degenerative disorder of the central and peripheral nervous systems.  It is characterized by the presence of globoid cells (cells that have more than one nucleus), the breakdown of the nerve’s protective myelin coating, and destruction of brain cells.  Krabbe disease is one of a group of genetic disorders called the leukodystrophies.  These disorders impair the growth or development of the myelin sheath, the fatty covering that acts as an insulator around nerve fibers, and cause severe deterioration of mental and motor skills.  Myelin, which lends its color to the “white matter” of the brain, is a complex substance made up of at least 10 different enzymes.  Each of the leukodystrophies affects one (and only one) of these substances.  Krabbe disease is caused by a deficiency ofgalactocerebrosidase, an essential enzyme for myelin metabolism.  The disease most often affects infants, with onset before age 6 months, but can occur in adolescence or adulthood.  Symptoms include irritability, unexplained fever, limb stiffness, seizures, feeding difficulties, vomiting, and slowing of mental and motor development.  Other symptoms include muscle weakness, spasticity, deafness, and blindness.  An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES and PSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses (MeSH).")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000049 "An autosomal recessive leukodystrophy caused by galactocerebrosidase deficiency and characterized by myelin loss and the presence of globoid cells.")
+AnnotationAssertion(rdfs:comment obo:ND_0000049 "Krabbe disease (also known as globoid cell leukodystrophy or galactosylceramide lipidosis) is a rare, often fatal degenerative disorder that affects the myelin sheath of the nervous system. This condition is inherited in an autosomal recessive pattern. The disease is named for the Danish neurologist Knud Haraldsen Krabbe.")
+AnnotationAssertion(rdfs:comment obo:ND_0000049 "a rare, inherited degenerative disorder of the central and peripheral nervous systems.  It is characterized by the presence of globoid cells (cells that have more than one nucleus), the breakdown of the nerve’s protective myelin coating, and destruction of brain cells.  Krabbe disease is one of a group of genetic disorders called the leukodystrophies.  These disorders impair the growth or development of the myelin sheath, the fatty covering that acts as an insulator around nerve fibers, and cause severe deterioration of mental and motor skills.  Myelin, which lends its color to the “white matter” of the brain, is a complex substance made up of at least 10 different enzymes.  Each of the leukodystrophies affects one (and only one) of these substances.  Krabbe disease is caused by a deficiency ofgalactocerebrosidase, an essential enzyme for myelin metabolism.  The disease most often affects infants, with onset before age 6 months, but can occur in adolescence or adulthood.  Symptoms include irritability, unexplained fever, limb stiffness, seizures, feeding difficulties, vomiting, and slowing of mental and motor development.  Other symptoms include muscle weakness, spasticity, deafness, and blindness.  An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES and PSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses (MeSH).")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000049 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000049 "Krabbe disease")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000049 "galactosylceramide lipidosis")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000049 "http://en.wikipedia.org/wiki/Krabbe_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000049 "http://www.ninds.nih.gov/disorders/krabbe/krabbe.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000049 "https://www.ncbi.nlm.nih.gov/books/NBK1238/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000049 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12533")
 AnnotationAssertion(rdfs:label obo:ND_0000049 "globoid cell leukodystrophy")
 SubClassOf(obo:ND_0000049 obo:ND_0002022)
@@ -1691,8 +1707,9 @@ SubClassOf(obo:ND_0000057 obo:ND_0000054)
 
 # Class: obo:ND_0000058 (Niemann-Pick disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000058 "A group of autosomal recessive disorders in which harmful quantities of lipids accumulate in the viscera and the central nervous system. They can be caused by deficiencies of enzyme activities ( SPHINGOMYELIN PHOSPHODIESTERASE) or defects in intracellular transport, resulting in the accumulation of SPHINGOMYELINS and CHOLESTEROL. There are various subtypes based on their clinical and genetic differences (MeSH).")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000058 "Niemann-Pick disease refers to a group of diseases passed down through families (inherited) in which fatty substances called lipids collect in the cells of the spleen, liver, and brain.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000058 "A group of autosomal recessive lipid storage disorders in which impaired lipid degradation or intracellular transport leads to lipid accumulation in affected tissues.")
+AnnotationAssertion(rdfs:comment obo:ND_0000058 "A group of autosomal recessive disorders in which harmful quantities of lipids accumulate in the viscera and the central nervous system. They can be caused by deficiencies of enzyme activities ( SPHINGOMYELIN PHOSPHODIESTERASE) or defects in intracellular transport, resulting in the accumulation of SPHINGOMYELINS and CHOLESTEROL. There are various subtypes based on their clinical and genetic differences (MeSH).")
+AnnotationAssertion(rdfs:comment obo:ND_0000058 "Niemann-Pick disease refers to a group of diseases passed down through families (inherited) in which fatty substances called lipids collect in the cells of the spleen, liver, and brain.
 
 There are four most commonly recognized forms of the disease: Types A, B, C, and D. Types A and B are also called Type I. Types C and D are also known as Type II.
 
@@ -1756,6 +1773,7 @@ Other tests might include:
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000058 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000058 "sphingomyelinase deficiency")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000058 "http://www.ncbi.nlm.nih.gov/pubmedhealth/PMH0002187/")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000058 "https://medlineplus.gov/genetics/condition/niemann-pick-disease/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000058 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12538")
 AnnotationAssertion(rdfs:comment obo:ND_0000058 "Also include 'type D Niemann-Pick disease' and possibly 'type E Niemann-Pick disease' as subclasses of 'Niemann-Pick disease'.  Perhaps types A and B should be subsumed under 'type I Niemann-Pick disease' while types C and D should be subsumed under 'type II Niemann-Pick disease'.")
 AnnotationAssertion(rdfs:label obo:ND_0000058 "Niemann-Pick disease")
@@ -1790,11 +1808,13 @@ SubClassOf(obo:ND_0000061 obo:ND_0000058)
 
 # Class: obo:ND_0000062 (Pelizaeus-Merzbacher disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000062 "A rare, slowly progressive disorder of myelin formation. Subtypes are referred to as classic, congenital, transitional, and adult forms of this disease. The classic form is X-chromosome linked, has its onset in infancy and is associated with a mutation of the proteolipid protein gene. Clinical manifestations include TREMOR, spasmus nutans, roving eye movements, ATAXIA, spasticity, and NYSTAGMUS, CONGENITAL. Death occurs by the third decade of life. The congenital form has similar characteristics but presents early in infancy and features rapid disease progression. Transitional and adult subtypes have a later onset and less severe symptomatology. Pathologic features include patchy areas of demyelination with preservation of perivascular islands (trigoid appearance) (MeSH).")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000062 "Pelizaeus–Merzbacher disease (PMD) is a rare central nervous system disorder in which coordination, motor abilities, and intellectual function are delayed to variable extents.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000062 "An X-linked leukodystrophy caused by pathogenic PLP1 variants that impair myelin formation in the central nervous system.")
+AnnotationAssertion(rdfs:comment obo:ND_0000062 "A rare, slowly progressive disorder of myelin formation. Subtypes are referred to as classic, congenital, transitional, and adult forms of this disease. The classic form is X-chromosome linked, has its onset in infancy and is associated with a mutation of the proteolipid protein gene. Clinical manifestations include TREMOR, spasmus nutans, roving eye movements, ATAXIA, spasticity, and NYSTAGMUS, CONGENITAL. Death occurs by the third decade of life. The congenital form has similar characteristics but presents early in infancy and features rapid disease progression. Transitional and adult subtypes have a later onset and less severe symptomatology. Pathologic features include patchy areas of demyelination with preservation of perivascular islands (trigoid appearance) (MeSH).")
+AnnotationAssertion(rdfs:comment obo:ND_0000062 "Pelizaeus–Merzbacher disease (PMD) is a rare central nervous system disorder in which coordination, motor abilities, and intellectual function are delayed to variable extents.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000062 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000062 "http://en.wikipedia.org/wiki/Pelizaeus%E2%80%93Merzbacher_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000062 "http://neurolex.org/wiki/Category:Pelizaeus-Merzbacher_Disease")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000062 "https://www.ncbi.nlm.nih.gov/books/NBK1182/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000062 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12546")
 AnnotationAssertion(rdfs:label obo:ND_0000062 "Pelizaeus-Merzbacher disease")
 SubClassOf(obo:ND_0000062 obo:ND_0002022)
@@ -1829,13 +1849,15 @@ SubClassOf(obo:ND_0000066 obo:ND_0000062)
 
 # Class: obo:ND_0000067 (polyradiculoneuropathy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000067 "Diseases characterized by injury or dysfunction involving multiple peripheral nerves and nerve roots. The process may primarily affect myelin or nerve axons. Two of the more common demyelinating forms are acute inflammatory polyradiculopathy ( GUILLAIN-BARRE SYNDROME) and POLYRADICULONEUROPATHY, CHRONIC INFLAMMATORY DEMYELINATING. Polyradiculoneuritis refers to inflammation of multiple peripheral nerves and spinal nerve roots (MeSH).")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000067 "Polyradiculoneuropathy describes a condition in which polyneuropathy and polyradiculopathy occur together. An example is Guillain-Barré syndrome.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000067 "A peripheral neuropathy involving dysfunction of multiple peripheral nerves and their roots.")
+AnnotationAssertion(rdfs:comment obo:ND_0000067 "Diseases characterized by injury or dysfunction involving multiple peripheral nerves and nerve roots. The process may primarily affect myelin or nerve axons. Two of the more common demyelinating forms are acute inflammatory polyradiculopathy ( GUILLAIN-BARRE SYNDROME) and POLYRADICULONEUROPATHY, CHRONIC INFLAMMATORY DEMYELINATING. Polyradiculoneuritis refers to inflammation of multiple peripheral nerves and spinal nerve roots (MeSH).")
+AnnotationAssertion(rdfs:comment obo:ND_0000067 "Polyradiculoneuropathy describes a condition in which polyneuropathy and polyradiculopathy occur together. An example is Guillain-Barré syndrome.
 
 Treatment with a single course of intravenous immunoglobulin (IVIG) infusions has been demonstrated to be a potentially effective treatment (reported to have caused prolonged remission in a case associated with systemic lupus (Systemic lupus erythematosus)).")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000067 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000067 "http://en.wikipedia.org/wiki/Polyradiculoneuropathy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000067 "http://neurolex.org/wiki/Category:Polyradiculoneuropathy")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000067 "https://meshb.nlm.nih.gov/record/ui?ui=D011129")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000067 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12553")
 AnnotationAssertion(rdfs:comment obo:ND_0000067 "See the comment for 'demyelinating autoimmune disease'.  Perhaps this class should be relocated under the class 'demyelinating autoimmune disease' since inflamation is an autoimmune response.")
 AnnotationAssertion(rdfs:label obo:ND_0000067 "polyradiculoneuropathy")
@@ -2156,11 +2178,13 @@ SubClassOf(obo:ND_0000095 obo:ND_0000094)
 
 # Class: obo:ND_0000096 (myoclonic epilepsy with ragged red fibers)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000096 "A mitochondrial encephalomyopathy characterized clinically by a mixed seizure disorder, myoclonus, progressive ataxia, spasticity, and a mild myopathy. Dysarthria, optic atrophy, growth retardation, deafness, and dementia may also occur. This condition tends to present in childhood and to be transmitted via maternal lineage. Muscle biopsies reveal ragged-red fibers and respiratory chain enzymatic defects.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000096 "MERRF syndrome (or Myoclonic Epilepsy with Ragged Red Fibers) is a mitochondrial disease. It is extremely rare, and has varying degrees of expressivity owing to heteroplasmy.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000096 "A mitochondrial disorder characterized by myoclonus, generalized epilepsy, ataxia, and ragged-red fibers in skeletal muscle.")
+AnnotationAssertion(rdfs:comment obo:ND_0000096 "A mitochondrial encephalomyopathy characterized clinically by a mixed seizure disorder, myoclonus, progressive ataxia, spasticity, and a mild myopathy. Dysarthria, optic atrophy, growth retardation, deafness, and dementia may also occur. This condition tends to present in childhood and to be transmitted via maternal lineage. Muscle biopsies reveal ragged-red fibers and respiratory chain enzymatic defects.")
+AnnotationAssertion(rdfs:comment obo:ND_0000096 "MERRF syndrome (or Myoclonic Epilepsy with Ragged Red Fibers) is a mitochondrial disease. It is extremely rare, and has varying degrees of expressivity owing to heteroplasmy.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000096 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000096 "http://en.wikipedia.org/wiki/MERRF_syndrome")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000096 "http://neurolex.org/wiki/Category:MERRF_Syndrome")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000096 "https://www.ncbi.nlm.nih.gov/books/NBK1520/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000096 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12724")
 AnnotationAssertion(oboInOwl:hasSynonym obo:ND_0000096 "MERRF syndrome")
 AnnotationAssertion(oboInOwl:hasSynonym obo:ND_0000096 "Myoclonic Epilepsy with Ragged Red Fibers")
@@ -2214,11 +2238,13 @@ SubClassOf(obo:ND_0000101 obo:ND_0000098)
 
 # Class: obo:ND_0000102 (rolandic epilepsy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000102 "An autosomal dominant inherited partial epilepsy syndrome with onset between age 3 and 13 years. Seizures are characterized by PARESTHESIA and tonic or clonic activity of the lower face associated with drooling and dysarthria. The episodes tend to occur at night and may become secondarily generalized. In most cases, affected children are neurologically and developmentally normal. The electroencephalogram shows characteristic high-voltage sharp waves over the central temporal regions, which are more prominent during drowsiness and sleep. In general, seizures do not continue beyond mid-adolescence.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000102 "In neurology and pediatrics, benign rolandic epilepsy or benign (childhood) epilepsy with centrotemporal (EEG) spikes (also known as sylvian seizures) is the most common epilepsy syndrome in childhood. Most children will outgrow the syndrome (it starts around the age of 3-13 with a peak around 8–9 years and stops around age 14-18), hence the label benign. The seizures start around the central sulcus of the brain (also called the centrotemporal area, located around the Rolandic fissure, after Luigi Rolando).")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000102 "A self-limited focal epilepsy of childhood characterized by centrotemporal spikes on electroencephalography and focal seizures that often affect the face and mouth.")
+AnnotationAssertion(rdfs:comment obo:ND_0000102 "An autosomal dominant inherited partial epilepsy syndrome with onset between age 3 and 13 years. Seizures are characterized by PARESTHESIA and tonic or clonic activity of the lower face associated with drooling and dysarthria. The episodes tend to occur at night and may become secondarily generalized. In most cases, affected children are neurologically and developmentally normal. The electroencephalogram shows characteristic high-voltage sharp waves over the central temporal regions, which are more prominent during drowsiness and sleep. In general, seizures do not continue beyond mid-adolescence.")
+AnnotationAssertion(rdfs:comment obo:ND_0000102 "In neurology and pediatrics, benign rolandic epilepsy or benign (childhood) epilepsy with centrotemporal (EEG) spikes (also known as sylvian seizures) is the most common epilepsy syndrome in childhood. Most children will outgrow the syndrome (it starts around the age of 3-13 with a peak around 8–9 years and stops around age 14-18), hence the label benign. The seizures start around the central sulcus of the brain (also called the centrotemporal area, located around the Rolandic fissure, after Luigi Rolando).")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000102 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000102 "http://en.wikipedia.org/wiki/Rolandic_epilepsy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000102 "http://neurolex.org/wiki/Category:Rolandic_Epilepsy")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000102 "https://www.epilepsydiagnosis.org/syndrome/ects-overview")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000102 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12732")
 AnnotationAssertion(rdfs:label obo:ND_0000102 "rolandic epilepsy")
 SubClassOf(obo:ND_0000102 obo:ND_0000098)
@@ -2324,15 +2350,17 @@ SubClassOf(obo:ND_0000113 obo:ND_0000001)
 
 # Class: obo:ND_0000114 (Huntingtons disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000114 "A familial disorder inherited as an autosomal dominant trait and characterized by the onset of progressive CHOREA and DEMENTIA in the fourth or fifth decade of life. Common initial manifestations include paranoia; poor impulse control; DEPRESSION; HALLUCINATIONS; and DELUSIONS. Eventually intellectual impairment; loss of fine motor control; ATHETOSIS; and diffuse chorea involving axial and limb musculature develops, leading to a vegetative state within 10-15 years of disease onset. The juvenile variant has a more fulminant course including SEIZURES; ATAXIA; dementia; and chorea.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000114 "Huntington's disease is an inherited disease that causes the progressive breakdown (degeneration) of nerve cells in the brain. Huntington's disease has a broad impact on a person's functional abilities and usually results in movement, thinking (cognitive) and psychiatric disorders.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000114 "Huntington's disease, chorea, or disorder (HD), is a neurodegenerative genetic disorder that affects muscle coordination and leads to cognitive decline and dementia. It typically becomes noticeable in middle age. HD is the most common genetic cause of abnormal involuntary writhing movements called chorea. It is much more common in people of Western European descent than in those of Asian or African ancestry. The disease is caused by an autosomal dominant mutation on either of an individual's two copies of a gene called Huntingtin, which means any child of an affected parent has a 50% risk of inheriting the disease. In the rare situations where both parents have an affected copy, the risk increases to 75%, and when either parent has two affected copies, the risk is 100% (all children will be affected). Physical symptoms of Huntington's disease can begin at any age from infancy to old age, but usually begin between 35 and 44 years of age. About 6% of cases start before the age of 21 years with an akinetic-rigid syndrome; they progress faster and vary slightly. The variant is classified as juvenile, akinetic-rigid or Westphal variant HD.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000114 "An autosomal dominant neurodegenerative disease caused by a pathogenic CAG repeat expansion in HTT and characterized by motor, cognitive, and psychiatric manifestations.")
+AnnotationAssertion(rdfs:comment obo:ND_0000114 "A familial disorder inherited as an autosomal dominant trait and characterized by the onset of progressive CHOREA and DEMENTIA in the fourth or fifth decade of life. Common initial manifestations include paranoia; poor impulse control; DEPRESSION; HALLUCINATIONS; and DELUSIONS. Eventually intellectual impairment; loss of fine motor control; ATHETOSIS; and diffuse chorea involving axial and limb musculature develops, leading to a vegetative state within 10-15 years of disease onset. The juvenile variant has a more fulminant course including SEIZURES; ATAXIA; dementia; and chorea.")
+AnnotationAssertion(rdfs:comment obo:ND_0000114 "Huntington's disease is an inherited disease that causes the progressive breakdown (degeneration) of nerve cells in the brain. Huntington's disease has a broad impact on a person's functional abilities and usually results in movement, thinking (cognitive) and psychiatric disorders.")
+AnnotationAssertion(rdfs:comment obo:ND_0000114 "Huntington's disease, chorea, or disorder (HD), is a neurodegenerative genetic disorder that affects muscle coordination and leads to cognitive decline and dementia. It typically becomes noticeable in middle age. HD is the most common genetic cause of abnormal involuntary writhing movements called chorea. It is much more common in people of Western European descent than in those of Asian or African ancestry. The disease is caused by an autosomal dominant mutation on either of an individual's two copies of a gene called Huntingtin, which means any child of an affected parent has a 50% risk of inheriting the disease. In the rare situations where both parents have an affected copy, the risk increases to 75%, and when either parent has two affected copies, the risk is 100% (all children will be affected). Physical symptoms of Huntington's disease can begin at any age from infancy to old age, but usually begin between 35 and 44 years of age. About 6% of cases start before the age of 21 years with an akinetic-rigid syndrome; they progress faster and vary slightly. The variant is classified as juvenile, akinetic-rigid or Westphal variant HD.
 
 Symptoms of the disease can vary between individuals and among affected members of the same family, but the symptoms progress predictably for most individuals. The earliest symptoms are a general lack of coordination and an unsteady gait. As the disease advances, uncoordinated, jerky body movements become more apparent, along with a decline in mental abilities and behavioral and psychiatric problems. Physical abilities are gradually impeded until coordinated movement becomes very difficult. Mental abilities generally decline into dementia.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000114 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000114 "http://en.wikipedia.org/wiki/Huntington%27s_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000114 "http://neurolex.org/wiki/Category:Huntingtons_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000114 "http://www.mayoclinic.com/health/huntingtons-disease/DS00401")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000114 "https://www.ncbi.nlm.nih.gov/books/NBK1305/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000114 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12500")
 AnnotationAssertion(rdfs:comment obo:ND_0000114 "Consider adding a class of diseases named 'polyglutamine disease' and make Huntingtons disease a child of polyglutamine disease.  Also add the classes 'dentato-rubral and pallido-luysian atrophy' (DRPLA) and 'spino-cerebellar ataxia' (SCA) and make them children of polyglutamine disease.
 
@@ -2386,8 +2414,9 @@ SubClassOf(obo:ND_0000118 obo:ND_0000068)
 
 # Class: obo:ND_0000119 (motor neuron disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000119 "Diseases characterized by a selective degeneration of the motor neurons of the spinal cord, brainstem, or motor cortex. Clinical subtypes are distinguished by the major site of degeneration. In AMYOTROPHIC LATERAL SCLEROSIS there is involvement of upper, lower, and brainstem motor neurons. In progressive muscular atrophy and related syndromes (see MUSCULAR ATROPHY, SPINAL) the motor neurons in the spinal cord are primarily affected. With progressive bulbar palsy ( BULBAR PALSY, PROGRESSIVE), the initial degeneration occurs in the brainstem. In primary lateral sclerosis, the cortical neurons are affected in isolation.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000119 "The motor neuron diseases (or motor neuron diseases) (MND) are a group of neurological disorders that selectively affect motor neurons, the cells that control voluntary muscle activity including speaking, walking, breathing, swallowing and general movement of the body.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000119 "A neurodegenerative disease characterized by the progressive loss of motor neurons in the motor cortex, brainstem, or spinal cord.")
+AnnotationAssertion(rdfs:comment obo:ND_0000119 "Diseases characterized by a selective degeneration of the motor neurons of the spinal cord, brainstem, or motor cortex. Clinical subtypes are distinguished by the major site of degeneration. In AMYOTROPHIC LATERAL SCLEROSIS there is involvement of upper, lower, and brainstem motor neurons. In progressive muscular atrophy and related syndromes (see MUSCULAR ATROPHY, SPINAL) the motor neurons in the spinal cord are primarily affected. With progressive bulbar palsy ( BULBAR PALSY, PROGRESSIVE), the initial degeneration occurs in the brainstem. In primary lateral sclerosis, the cortical neurons are affected in isolation.")
+AnnotationAssertion(rdfs:comment obo:ND_0000119 "The motor neuron diseases (or motor neuron diseases) (MND) are a group of neurological disorders that selectively affect motor neurons, the cells that control voluntary muscle activity including speaking, walking, breathing, swallowing and general movement of the body.
 
 Forms of motor neuron disease include:
     amyotrophic lateral sclerosis (ALS) (sometimes called Lou Gehrig's disease)
@@ -2399,6 +2428,7 @@ Forms of motor neuron disease include:
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000119 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000119 "http://en.wikipedia.org/wiki/Motor_neurone_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000119 "http://neurolex.org/wiki/Category:Motor_Neuron_Disease")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000119 "https://www.ninds.nih.gov/health-information/disorders/motor-neuron-diseases")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000119 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12565")
 AnnotationAssertion(rdfs:label obo:ND_0000119 "motor neuron disease")
 EquivalentClasses(obo:ND_0000119 ObjectIntersectionOf(obo:ND_0000113 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003001) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006032)))
@@ -2406,14 +2436,16 @@ SubClassOf(obo:ND_0000119 obo:ND_0000113)
 
 # Class: obo:ND_0000120 (amyotrophic lateral sclerosis)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000120 "A degenerative disorder affecting upper MOTOR NEURONS in the brain and lower motor neurons in the brain stem and SPINAL CORD. Disease onset is usually after the age of 50 and the process is usually fatal within 3 to 6 years. Clinical manifestations include progressive weakness, atrophy, FASCICULATION, hyperreflexia, DYSARTHRIA, dysphagia, and eventual paralysis of respiratory function. Pathologic features include the replacement of motor neurons with fibrous ASTROCYTES and atrophy of anterior SPINAL NERVE ROOTS and corticospinal tracts.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000120 "Amyotrophic lateral sclerosis (ALS), also referred to as Lou Gehrig's disease, is a form of motor neuron disease caused by the degeneration of neurons located in the ventral horn of the spinal cord and the cortical neurons that provide their afferent input. The condition is often called Lou Gehrig's disease in North America, after the famous New York Yankees baseball player who was diagnosed with the disease in 1939. The disorder is characterized by rapidly progressive weakness, muscle atrophy and fasciculations, spasticity, dysarthria, dysphagia, and respiratory compromise. Sensory function generally is spared, as is autonomic, and oculomotor activity. ALS is a progressive, fatal, neurodegenerative disease with most affected patients dying of respiratory compromise and pneumonia after 2 to 3 years; although some perish within a year from the onset of symptoms, and occasional individuals have a more indolent course and survive for many years.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000120 "A motor neuron disease in which degeneration of upper and lower motor neurons causes progressive muscle weakness.")
+AnnotationAssertion(rdfs:comment obo:ND_0000120 "A degenerative disorder affecting upper MOTOR NEURONS in the brain and lower motor neurons in the brain stem and SPINAL CORD. Disease onset is usually after the age of 50 and the process is usually fatal within 3 to 6 years. Clinical manifestations include progressive weakness, atrophy, FASCICULATION, hyperreflexia, DYSARTHRIA, dysphagia, and eventual paralysis of respiratory function. Pathologic features include the replacement of motor neurons with fibrous ASTROCYTES and atrophy of anterior SPINAL NERVE ROOTS and corticospinal tracts.")
+AnnotationAssertion(rdfs:comment obo:ND_0000120 "Amyotrophic lateral sclerosis (ALS), also referred to as Lou Gehrig's disease, is a form of motor neuron disease caused by the degeneration of neurons located in the ventral horn of the spinal cord and the cortical neurons that provide their afferent input. The condition is often called Lou Gehrig's disease in North America, after the famous New York Yankees baseball player who was diagnosed with the disease in 1939. The disorder is characterized by rapidly progressive weakness, muscle atrophy and fasciculations, spasticity, dysarthria, dysphagia, and respiratory compromise. Sensory function generally is spared, as is autonomic, and oculomotor activity. ALS is a progressive, fatal, neurodegenerative disease with most affected patients dying of respiratory compromise and pneumonia after 2 to 3 years; although some perish within a year from the onset of symptoms, and occasional individuals have a more indolent course and survive for many years.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000120 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000120 "ALS")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000120 "Lou Gehrig's disease")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000120 "Lou Gehrigs disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000120 "http://en.wikipedia.org/wiki/Amyotrophic_lateral_sclerosis")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000120 "http://neurolex.org/wiki/Category:Amyotrophic_Lateral_Sclerosis")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000120 "https://www.ninds.nih.gov/health-information/disorders/amyotrophic-lateral-sclerosis-als")
 AnnotationAssertion(obo:IAO_0000232 obo:ND_0000120 "See the following link for information on subtypes/variants of ALS:http://www.alshopefoundation.org/understanding-als/types-of-als.php
 Also see the following for an alternative terms:
 http://www.alsa.org/about-als/forms-of-als.html
@@ -2427,8 +2459,9 @@ SubClassOf(obo:ND_0000120 obo:ND_0000119)
 
 # Class: obo:ND_0000121 (progressive bulbar palsy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000121 "A motor neuron disease marked by progressive weakness of the muscles innervated by cranial nerves of the lower brain stem. Clinical manifestations include dysarthria, dysphagia, facial weakness, tongue weakness, and fasciculations of the tongue and facial muscles. The adult form of the disease is marked initially by bulbar weakness which progresses to involve motor neurons throughout the neuroaxis. Eventually this condition may become indistinguishable from AMYOTROPHIC LATERAL SCLEROSIS. Fazio-Londe syndrome is an inherited form of this illness which occurs in children and young adults.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000121 "Progressive bulbar palsy (also known simply as PBP) is a medical condition. It belongs to a group of disorders known as motor neuron diseases (Lapiedra 2002). PBP is a disease that attacks the nerves supplying the bulbar muscles. These disorders are characterized by the degeneration of motor neurons in the cerebral cortex, spinal cord, brain stem, and pyramidal tracts. This specifically involves the glossopharyngeal nerve (IX), vagus nerve (X), and hypoglossal nerve (XII) (Hughes 1998).
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000121 "A motor neuron disease characterized by progressive weakness of the muscles supplied by lower cranial nerves, impairing speech and swallowing.")
+AnnotationAssertion(rdfs:comment obo:ND_0000121 "A motor neuron disease marked by progressive weakness of the muscles innervated by cranial nerves of the lower brain stem. Clinical manifestations include dysarthria, dysphagia, facial weakness, tongue weakness, and fasciculations of the tongue and facial muscles. The adult form of the disease is marked initially by bulbar weakness which progresses to involve motor neurons throughout the neuroaxis. Eventually this condition may become indistinguishable from AMYOTROPHIC LATERAL SCLEROSIS. Fazio-Londe syndrome is an inherited form of this illness which occurs in children and young adults.")
+AnnotationAssertion(rdfs:comment obo:ND_0000121 "Progressive bulbar palsy (also known simply as PBP) is a medical condition. It belongs to a group of disorders known as motor neuron diseases (Lapiedra 2002). PBP is a disease that attacks the nerves supplying the bulbar muscles. These disorders are characterized by the degeneration of motor neurons in the cerebral cortex, spinal cord, brain stem, and pyramidal tracts. This specifically involves the glossopharyngeal nerve (IX), vagus nerve (X), and hypoglossal nerve (XII) (Hughes 1998).
 
 This disorder should not be confused with pseudobulbar palsy or progressive spinal muscular atrophy (Hughes 1998). The term Infantile progressive bulbar palsy is used to describe progressive bulbar palsy in children.
 
@@ -2436,6 +2469,7 @@ Some neurologists consider this disorder to be a subset of amyotrophic lateral s
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000121 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000121 "http://en.wikipedia.org/wiki/Progressive_bulbar_palsy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000121 "http://neurolex.org/wiki/Category:Progressive_Bulbar_Palsy")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000121 "https://www.ninds.nih.gov/health-information/disorders/motor-neuron-diseases")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000121 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12567")
 AnnotationAssertion(rdfs:label obo:ND_0000121 "progressive bulbar palsy")
 EquivalentClasses(obo:ND_0000121 ObjectIntersectionOf(obo:ND_0000119 ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006034)))
@@ -2443,12 +2477,14 @@ SubClassOf(obo:ND_0000121 obo:ND_0000119)
 
 # Class: obo:ND_0000122 (spinal muscular atrophy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000122 "A group of recessively inherited diseases that feature progressive muscular atrophy and hypotonia. They are classified as type I (Werdnig-Hoffman disease), type II (intermediate form), and type III (Kugelberg-Welander disease). Type I is fatal in infancy, type II has a late infantile onset and is associated with survival into the second or third decade. Type III has its onset in childhood, and is slowly progressive.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000122 "Spinal Muscular Atrophy (SMA) is a neuromuscular disease characterized by degeneration of motor neurons, resulting in progressive muscular atrophy (wasting away) and weakness. The clinical spectrum of SMA ranges from early infant death to normal adult life with only mild weakness. These patients often require comprehensive medical care involving multiple disciplines, including pediatric pulmonology, pediatric neurology, pediatric orthopedic surgery, Lower Extremity & Spinal Orthosis, pediatric critical care, and physical medicine and rehabilitation; and physical therapy, occupational therapy, respiratory therapy, and clinical nutrition. Genetic counseling is also helpful for the parents and family members. Sensation and the ability to feel are not affected. Intellectual activity is normal and it is often observed that patients with SMA are unusually bright and sociable.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000122 "A group of inherited motor neuron diseases in which degeneration of lower motor neurons, especially in the spinal cord, causes muscle weakness and atrophy.")
+AnnotationAssertion(rdfs:comment obo:ND_0000122 "A group of recessively inherited diseases that feature progressive muscular atrophy and hypotonia. They are classified as type I (Werdnig-Hoffman disease), type II (intermediate form), and type III (Kugelberg-Welander disease). Type I is fatal in infancy, type II has a late infantile onset and is associated with survival into the second or third decade. Type III has its onset in childhood, and is slowly progressive.")
+AnnotationAssertion(rdfs:comment obo:ND_0000122 "Spinal Muscular Atrophy (SMA) is a neuromuscular disease characterized by degeneration of motor neurons, resulting in progressive muscular atrophy (wasting away) and weakness. The clinical spectrum of SMA ranges from early infant death to normal adult life with only mild weakness. These patients often require comprehensive medical care involving multiple disciplines, including pediatric pulmonology, pediatric neurology, pediatric orthopedic surgery, Lower Extremity & Spinal Orthosis, pediatric critical care, and physical medicine and rehabilitation; and physical therapy, occupational therapy, respiratory therapy, and clinical nutrition. Genetic counseling is also helpful for the parents and family members. Sensation and the ability to feel are not affected. Intellectual activity is normal and it is often observed that patients with SMA are unusually bright and sociable.
 The term \"juvenile spinal muscular atrophy\" refers to Kugelberg-Welander syndrome.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000122 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000122 "http://en.wikipedia.org/wiki/Spinal_muscular_atrophy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000122 "http://neurolex.org/wiki/Category:Spinal_Muscular_Atrophy_(SMA)")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000122 "https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000122 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12568")
 AnnotationAssertion(rdfs:label obo:ND_0000122 "spinal muscular atrophy")
 EquivalentClasses(obo:ND_0000122 ObjectIntersectionOf(obo:ND_0000119 ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006035)))
@@ -2577,8 +2613,9 @@ SubClassOf(obo:ND_0000134 obo:ND_0000133)
 
 # Class: obo:ND_0000135 (paraneoplastic cerebellar degeneration)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000135 "Cerebellar degeneration associated with a remote neoplasm. Clinical manifestations include progressive limb and GAIT ATAXIA; DYSARTHRIA; and NYSTAGMUS, PATHOLOGIC. The histologic type of the associated neoplasm is usually carcinoma or lymphoma. Pathologically the cerebellar cortex and subcortical nuclei demonstrate diffuse degenerative changes. Anti-Purkinje cell antibodies (anti-Yo) are found in the serum of approximately 50% of affected individuals.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000135 "Paraneoplastic cerebellar degeneration is a paraneoplastic phenomenon associated with lung, ovarian, breast, and other cancers.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000135 "A nervous system paraneoplastic syndrome in which an immune response associated with a remote neoplasm leads to degeneration of the cerebellum.")
+AnnotationAssertion(rdfs:comment obo:ND_0000135 "Cerebellar degeneration associated with a remote neoplasm. Clinical manifestations include progressive limb and GAIT ATAXIA; DYSARTHRIA; and NYSTAGMUS, PATHOLOGIC. The histologic type of the associated neoplasm is usually carcinoma or lymphoma. Pathologically the cerebellar cortex and subcortical nuclei demonstrate diffuse degenerative changes. Anti-Purkinje cell antibodies (anti-Yo) are found in the serum of approximately 50% of affected individuals.")
+AnnotationAssertion(rdfs:comment obo:ND_0000135 "Paraneoplastic cerebellar degeneration is a paraneoplastic phenomenon associated with lung, ovarian, breast, and other cancers.
 
 It is believed to be due to an autoimmune reaction targeted against components of the central nervous system (specifically Purkinje cells and large brain stem nuclei). It is thought to be caused by an anti-neuronal antibody known as anti-Yo but in lung paraneoplastic cerebellar degeneration, it is thought to be caused by antibody called \"anti-Hu\".
 
@@ -2586,6 +2623,8 @@ One of the better characterized paraneoplastic neurologic syndrome is cerebellar
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000135 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000135 "http://en.wikipedia.org/wiki/Paraneoplastic_cerebellar_degeneration")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000135 "http://neurolex.org/wiki/Category:Paraneoplastic_Cerebellar_Degeneration")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000135 "https://pubmed.ncbi.nlm.nih.gov/38494276/")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000135 "https://meshb.nlm.nih.gov/record/ui?ui=D020362")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000135 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12645")
 AnnotationAssertion(rdfs:label obo:ND_0000135 "paraneoplastic cerebellar degeneration")
 SubClassOf(obo:ND_0000135 obo:ND_0000133)
@@ -2708,13 +2747,15 @@ SubClassOf(obo:ND_0000139 obo:ND_0000068)
 
 # Class: obo:ND_0000140 (Picks disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000140 "Pick's disease, is a rare neurodegenerative disease that causes progressive destruction of nerve cells in the brain. Symptoms include loss of speech (aphasia), and dementia. While some of the symptoms can initially be alleviated, the disease progresses and patients often die within two to ten years. A defining characteristic of the disease is build up of tau proteins in neurons, accumulating into silver-staining, spherical aggregations known as \"Pick bodies\".
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000140 "A neurodegenerative disease characterized by frontotemporal degeneration and neuronal inclusions called Pick bodies that contain aggregated tau.")
+AnnotationAssertion(rdfs:comment obo:ND_0000140 "Pick's disease, is a rare neurodegenerative disease that causes progressive destruction of nerve cells in the brain. Symptoms include loss of speech (aphasia), and dementia. While some of the symptoms can initially be alleviated, the disease progresses and patients often die within two to ten years. A defining characteristic of the disease is build up of tau proteins in neurons, accumulating into silver-staining, spherical aggregations known as \"Pick bodies\".
 
 While the term Pick's disease was once used to represent a class of clinical syndromes with symptoms attributable to frontal and temporal lobe dysfunction, it is now used among professionals to mean a specific pathology that is just one of the causes of frontotemporal lobar degeneration. Some people still use the term Pick's disease to mean the more general clinical syndrome of frontotemporal lobar degeneration, but this has previously led to confusion among both professionals and patients and so its use should be restricted to the specific pathological subtype described below. It is also known as Pick disease and PiD (not to be confused with Pelvic Inflammatory Disease (PID) or Parkinson's Disease (PD)).")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000140 "a clinical syndrome associated with shrinking of the frontal and temporal anterior lobes of the brain. Originally known as Pick’s disease, the name and classification of FTD has been a topic of discussion for over a century.  The current designation of the syndrome groups together Pick’s disease, primary progressive aphasia, and semantic dementia as FTD.  Some doctors propose adding corticobasal degeneration and progressive supranuclear palsy to FTD and calling the group Pick Complex.  These designations will continue to be debated.  As it is defined today, the symptoms of FTD fall into two clinical patterns that involve either (1) changes in behavior, or (2) problems with language.")
+AnnotationAssertion(rdfs:comment obo:ND_0000140 "a clinical syndrome associated with shrinking of the frontal and temporal anterior lobes of the brain. Originally known as Pick’s disease, the name and classification of FTD has been a topic of discussion for over a century.  The current designation of the syndrome groups together Pick’s disease, primary progressive aphasia, and semantic dementia as FTD.  Some doctors propose adding corticobasal degeneration and progressive supranuclear palsy to FTD and calling the group Pick Complex.  These designations will continue to be debated.  As it is defined today, the symptoms of FTD fall into two clinical patterns that involve either (1) changes in behavior, or (2) problems with language.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000140 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000140 "http://en.wikipedia.org/wiki/Pick%27s_disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000140 "http://www.ninds.nih.gov/disorders/picks/picks.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000140 "https://pubmed.ncbi.nlm.nih.gov/26583316/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000140 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#nlx_dys_090801")
 AnnotationAssertion(rdfs:comment obo:ND_0000140 "NIF-Dysfunction does not provide a definition for Picks disease.
 
@@ -2741,15 +2782,18 @@ SubClassOf(obo:ND_0000141 obo:ND_0000180)
 
 # Class: obo:ND_0000142 (bovine spngiform encephalopathy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000142 "Bovine spongiform encephalopathy (BSE), commonly known as mad-cow disease, is a fatal neurodegenerative disease in cattle that causes a spongy degeneration in the brain and spinal cord. BSE has a long incubation period, about 30 months to 8 years, usually affecting adult cattle at a peak age onset of four to five years, all breeds being equally susceptible.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000142 "A fatal prion disease of cattle characterized by progressive neurological deterioration and spongiform changes in the central nervous system.")
+AnnotationAssertion(rdfs:comment obo:ND_0000142 "Bovine spongiform encephalopathy (BSE), commonly known as mad-cow disease, is a fatal neurodegenerative disease in cattle that causes a spongy degeneration in the brain and spinal cord. BSE has a long incubation period, about 30 months to 8 years, usually affecting adult cattle at a peak age onset of four to five years, all breeds being equally susceptible.
 
 The disease may be most easily transmitted to human beings by eating food contaminated with the brain, spinal cord or digestive tract of infected carcasses. However, it should also be noted that the infectious agent, although most highly concentrated in nervous tissue, can be found in virtually all tissues throughout the body, including blood. In humans, it is known as new variant Creutzfeldt–Jakob disease (vCJD or nvCJD), and by October 2009, it had killed 166 people in the United Kingdom, and 44 elsewhere.
 
 A British inquiry into BSE concluded that the epizootic was caused by cattle, who are normally herbivores, being fed the remains of other cattle in the form of meat and bone meal (MBM), which caused the infectious agent to spread. There are studies indicating that the cause of BSE may be from the contamination of MBM from sheep with scrapie that were processed in the same slaughterhouse. The epidemic was probably accelerated by the recycling of infected bovine tissues prior to the recognition of BSE. The origin of the disease itself remains unknown. The infectious agent is distinctive for the high temperatures at which it remains viable; this contributed to the spread of the disease in the United Kingdom, which had reduced the temperatures used during its rendering process. Another contributory factor was the feeding of infected protein supplements to very young calves.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000142 "a progressive neurological disorder of cattle that results from infection by an unusual transmissible agent called a prion. The nature of the transmissible agent is not well understood. Currently, the most accepted theory is that the agent is a modified form of a normal protein known as prion protein. For reasons that are not yet understood, the normal prion protein changes into a pathogenic (harmful) form that then damages the central nervous system of cattle.")
+AnnotationAssertion(rdfs:comment obo:ND_0000142 "a progressive neurological disorder of cattle that results from infection by an unusual transmissible agent called a prion. The nature of the transmissible agent is not well understood. Currently, the most accepted theory is that the agent is a modified form of a normal protein known as prion protein. For reasons that are not yet understood, the normal prion protein changes into a pathogenic (harmful) form that then damages the central nervous system of cattle.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000142 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000142 "http://en.wikipedia.org/wiki/Bovine_spongiform_encephalopathy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000142 "http://www.cdc.gov/ncidod/dvrd/bse/")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000142 "https://www.cdc.gov/mad-cow/php/animal-health/index.html")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000142 "https://www.aphis.usda.gov/sites/default/files/bse-case-definition.pdf")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000142 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12690")
 AnnotationAssertion(rdfs:comment obo:ND_0000142 "Should the term 'new variant Creutzfeldt–Jakob disease' be included in ND?")
 AnnotationAssertion(rdfs:label obo:ND_0000142 "bovine spngiform encephalopathy")
@@ -2852,19 +2896,24 @@ SubClassOf(obo:ND_0000148 obo:ND_0000141)
 
 # Class: obo:ND_0000149 (kuru)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000149 "Kuru is an incurable degenerative neurological disorder that is a type of transmissible spongiform encephalopathy, caused by a prion found in humans. The term \"kuru\" derives from the Fore word \"kuria/guria\" (\"to shake\"), a reference to the body tremors that are a classic symptom of the disease; it is also known among the Fore as the laughing sickness due to the pathologic bursts of laughter people would display when afflicted with the disease. It is now widely accepted that Kuru was transmitted among members of the Fore tribe of Papua New Guinea via cannibalism.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000149 "a rare and fatal brain disorder that occurred at epidemic levels during the 1950s-60s among the Fore people in the highlands of New Guinea. The disease was the result of the practice of ritualistic cannibalism among the Fore, in which relatives prepared and consumed the tissues (including brain) of deceased family members. Brain tissue from individuals with kuru was highly infectious, and the disease was transmitted either through eating or by contact with open sores or wounds.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000149 "An acquired human prion disease characterized by progressive cerebellar ataxia and fatal neurodegeneration.")
+AnnotationAssertion(rdfs:comment obo:ND_0000149 "Kuru is an incurable degenerative neurological disorder that is a type of transmissible spongiform encephalopathy, caused by a prion found in humans. The term \"kuru\" derives from the Fore word \"kuria/guria\" (\"to shake\"), a reference to the body tremors that are a classic symptom of the disease; it is also known among the Fore as the laughing sickness due to the pathologic bursts of laughter people would display when afflicted with the disease. It is now widely accepted that Kuru was transmitted among members of the Fore tribe of Papua New Guinea via cannibalism.")
+AnnotationAssertion(rdfs:comment obo:ND_0000149 "a rare and fatal brain disorder that occurred at epidemic levels during the 1950s-60s among the Fore people in the highlands of New Guinea. The disease was the result of the practice of ritualistic cannibalism among the Fore, in which relatives prepared and consumed the tissues (including brain) of deceased family members. Brain tissue from individuals with kuru was highly infectious, and the disease was transmitted either through eating or by contact with open sores or wounds.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000149 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000149 "http://en.wikipedia.org/wiki/Kuru_%28disease%29")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000149 "http://www.ninds.nih.gov/disorders/kuru/kuru.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000149 "https://www.orpha.net/en/disease/detail/454745")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000149 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12693")
 AnnotationAssertion(rdfs:label obo:ND_0000149 "kuru")
 SubClassOf(obo:ND_0000149 obo:ND_0000141)
 
 # Class: obo:ND_0000150 (scrapie)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000150 "A prion disease found exclusively among the Fore linguistic group natives of the highlands of NEW GUINEA. The illness is primarily restricted to adult females and children of both sexes. It is marked by the subacute onset of tremor and ataxia followed by motor weakness and incontinence. Death occurs within 3-6 months of disease onset. The condition is associated with ritual cannibalism, and has become rare since this practice has been discontinued. Pathologic features include a noninflammatory loss of neurons that is most prominent in the cerebellum, glial proliferation, and amyloid plaques.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000150 "Scrapie is a fatal, degenerative disease that affects the nervous systems of sheep and goats. It is one of several transmissible spongiform encephalopathies (TSEs), which are related to bovine spongiform encephalopathy (BSE or \"mad cow disease\") and chronic wasting disease of deer. Like other spongiform encephalopathies, scrapie is caused by a prion. Scrapie has been known since the 18th century (1732) and does not appear to be transmissible to humans.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000150 "A fatal prion disease in which the central nervous system progressively degenerates in affected sheep or goats.")
+AnnotationAssertion(obo:IAO_0000116 obo:ND_0000150 "Legacy text attached to this class describes kuru (ND_0000149).
+
+A prion disease found exclusively among the Fore linguistic group natives of the highlands of NEW GUINEA. The illness is primarily restricted to adult females and children of both sexes. It is marked by the subacute onset of tremor and ataxia followed by motor weakness and incontinence. Death occurs within 3-6 months of disease onset. The condition is associated with ritual cannibalism, and has become rare since this practice has been discontinued. Pathologic features include a noninflammatory loss of neurons that is most prominent in the cerebellum, glial proliferation, and amyloid plaques.")
+AnnotationAssertion(rdfs:comment obo:ND_0000150 "Scrapie is a fatal, degenerative disease that affects the nervous systems of sheep and goats. It is one of several transmissible spongiform encephalopathies (TSEs), which are related to bovine spongiform encephalopathy (BSE or \"mad cow disease\") and chronic wasting disease of deer. Like other spongiform encephalopathies, scrapie is caused by a prion. Scrapie has been known since the 18th century (1732) and does not appear to be transmissible to humans.
 
 The name scrapie is derived from one of the clinical signs of the condition, wherein affected animals will compulsively scrape off their fleece against rocks, trees or fences. The disease apparently causes an itching sensation in the animals. Other clinical signs include excessive lip-smacking, altered gaits, and convulsive collapse.
 
@@ -2872,6 +2921,7 @@ Scrapie is infectious and transmissible among similar animals, and so one of the
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000150 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000150 "http://en.wikipedia.org/wiki/Scrapie")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000150 "http://neurolex.org/wiki/Category:Scrapie")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000150 "https://www.aphis.usda.gov/livestock-poultry-disease/sheep-goat/scrapie")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000150 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12694")
 AnnotationAssertion(rdfs:comment obo:ND_0000150 "The NIF-Dysfunction definition of 'scrapie' is incorrect.  It has been mistakenly copied from the NIF-Dysfunction definition of 'kuru'.")
 AnnotationAssertion(rdfs:label obo:ND_0000150 "scrapie")
@@ -2879,8 +2929,9 @@ SubClassOf(obo:ND_0000150 obo:ND_0000141)
 
 # Class: obo:ND_0000151 (tauopathy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000151 "Neurodegenerative disorders involving deposition of abnormal tau protein isoforms ( TAU PROTEINS) in neurons and glial cells in the brain. Pathological aggregations of tau proteins are associated with mutation of the tau gene on chromosome 17 in patients with ALZHEIMER DISEASE; DEMENTIA; PARKINSONIAN DISORDERS; progressive supranuclear palsy ( SUPRANUCLEAR PALSY, PROGRESSIVE); and corticobasal degeneration (MeSH).")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000151 "Tauopathies are a class of neurodegenerative diseases resulting from the pathological aggregation of tau protein in the human brain.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000151 "A neurodegenerative disease characterized by pathological accumulation of aggregated tau in neurons or glial cells.")
+AnnotationAssertion(rdfs:comment obo:ND_0000151 "Neurodegenerative disorders involving deposition of abnormal tau protein isoforms ( TAU PROTEINS) in neurons and glial cells in the brain. Pathological aggregations of tau proteins are associated with mutation of the tau gene on chromosome 17 in patients with ALZHEIMER DISEASE; DEMENTIA; PARKINSONIAN DISORDERS; progressive supranuclear palsy ( SUPRANUCLEAR PALSY, PROGRESSIVE); and corticobasal degeneration (MeSH).")
+AnnotationAssertion(rdfs:comment obo:ND_0000151 "Tauopathies are a class of neurodegenerative diseases resulting from the pathological aggregation of tau protein in the human brain.
 
 The best known of these illnesses is Alzheimer's disease (AD), where tau protein is deposited within neurons in the form of neurofibrillary tangles (NFTs). They were first described by the eponymous Alois Alzheimer in one of his patients suffering from the disorder. Tangles are formed by hyperphosphorylation of a microtubule-associated protein known as tau, causing it to aggregate in an insoluble form. (These aggregations of hyperphosphorylated tau protein are also referred to as PHF, or \"paired helical filaments\"). The precise mechanism of tangle formation is not completely understood, and it is still controversial whether tangles are a primary causative factor in the disease or play a more peripheral role. AD is also classified as an amyloidosis because of the presence of senile plaques.
 
@@ -2909,6 +2960,7 @@ The non-Alzheimer's tauopathies are sometimes grouped together as \"Pick's compl
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000151 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000151 "http://en.wikipedia.org/wiki/Tauopathy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000151 "http://neurolex.org/wiki/Category:Tauopathy")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000151 "https://meshb.nlm.nih.gov/record/ui?ui=D024801")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000151 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12696")
 AnnotationAssertion(rdfs:comment obo:ND_0000151 "There have been many more subtypes of tauopathy than the two that are included in NIF-Dysfunction.  These additional tauopathies should probably be added to ND.")
 AnnotationAssertion(rdfs:label obo:ND_0000151 "tauopathy")
@@ -2936,16 +2988,18 @@ SubClassOf(obo:ND_0000152 obo:ND_0000186)
 
 # Class: obo:ND_0000153 (semantic aphasia)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000153 "Semantic dementia (SD) is a progressive neurodegenerative disorder characterized by loss of semantic memory in both the verbal and non-verbal domains. The most common presenting symptoms are in the verbal domain however (with loss of word meaning) and it is therefore often characterized (incorrectly) as a primary language disorder (a so-called progressive fluent aphasia).
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000153 "A progressive frontotemporal syndrome characterized by loss of semantic knowledge, especially the ability to understand word meanings.")
+AnnotationAssertion(rdfs:comment obo:ND_0000153 "Semantic dementia (SD) is a progressive neurodegenerative disorder characterized by loss of semantic memory in both the verbal and non-verbal domains. The most common presenting symptoms are in the verbal domain however (with loss of word meaning) and it is therefore often characterized (incorrectly) as a primary language disorder (a so-called progressive fluent aphasia).
 SD patients sometimes show symptoms of surface dyslexia, a relatively selective impairment in reading low-frequency words with exceptional or atypical spelling-to-sound correspondences. 
 SD is one of the three canonical clinical syndromes associated with frontotemporal lobar degeneration. SD is a clinically-defined syndrome, but is associated with predominantly temporal lobe atrophy (left greater than right) and hence is sometimes called temporal variant FTLD (tvFTLD).
 
 The majority of patients with SD will have ubiquitin-positive, TDP-43 positive, tau-negative inclusions, although other pathologies have been described more infrequently, namely tau-positive Pick's disease and Alzheimer's pathology.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000153 "aphasia characterized by the loss of recognition of the meaning of words and phrases.")
+AnnotationAssertion(rdfs:comment obo:ND_0000153 "aphasia characterized by the loss of recognition of the meaning of words and phrases.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000153 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000153 "SD")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000153 "http://en.wikipedia.org/wiki/Semantic_dementia")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000153 "http://www.merriam-webster.com/medical/semantic%20aphasia")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000153 "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390934/")
 AnnotationAssertion(rdfs:comment obo:ND_0000153 "*** TO DO ***
 Revise definition.
 Confirm that this is a disease and not just a syndrome.")
@@ -3057,11 +3111,15 @@ SubClassOf(obo:ND_0000162 obo:ND_0000161)
 
 # Class: obo:ND_0000163 (logopenic aphasia)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000163 "Logopenic progressive aphasia (LPA) is a form of primary progressive aphasia characterized by slow speech and impaired syntactic comprehension and naming. It is similar to Wernicke's aphasia and is associated with atrophy to the left posterior temporal cortex and inferior parietal lobule. It is suspected that an atypical form of Alzheimer's disease is the most common cause of logopenic progressive aphasia.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000163 "speech rate was slow, with long word-finding pauses. Grammar and articulation were preserved, although phonological paraphasias could be present. Repetition and comprehension were impaired for sentences but preserved for single words, and naming was moderately affected. Investigation of phonological loop functions showed that patients were severely impaired in digit, letter, and word span tasks. Performance did not improve with pointing, was influenced by word length, and did not show the normal phonological similarity effect. Atrophy or decreased blood flow was consistently found in the posterior portion of the left superior and middle temporal gyri and inferior parietal lobule.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000163 "The logopenic presentation of atypical Alzheimer's disease, characterized by progressive difficulty retrieving words and repeating phrases or sentences.")
+AnnotationAssertion(rdfs:comment obo:ND_0000163 "Logopenic progressive aphasia (LPA) is a form of primary progressive aphasia characterized by slow speech and impaired syntactic comprehension and naming. It is similar to Wernicke's aphasia and is associated with atrophy to the left posterior temporal cortex and inferior parietal lobule. It is suspected that an atypical form of Alzheimer's disease is the most common cause of logopenic progressive aphasia.")
+AnnotationAssertion(rdfs:comment obo:ND_0000163 "speech rate was slow, with long word-finding pauses. Grammar and articulation were preserved, although phonological paraphasias could be present. Repetition and comprehension were impaired for sentences but preserved for single words, and naming was moderately affected. Investigation of phonological loop functions showed that patients were severely impaired in digit, letter, and word span tasks. Performance did not improve with pointing, was influenced by word length, and did not show the normal phonological similarity effect. Atrophy or decreased blood flow was consistently found in the posterior portion of the left superior and middle temporal gyri and inferior parietal lobule.")
+AnnotationAssertion(obo:IAO_0000116 obo:ND_0000163 "ND currently places this class under atypical Alzheimer's disease (ND_0000161). In the clinical classification, the logopenic variant of primary progressive aphasia is defined by its language phenotype and can have other causes.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000163 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000163 "http://en.wikipedia.org/wiki/Logopenic_progressive_aphasia")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000163 "http://www.neurology.org/content/71/16/1227")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000163 "https://pmc.ncbi.nlm.nih.gov/articles/PMC3059138/")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000163 "https://pmc.ncbi.nlm.nih.gov/articles/PMC6538053/")
 AnnotationAssertion(rdfs:comment obo:ND_0000163 "Should be inferred to be a subtype of primary progressive aphasia.")
 AnnotationAssertion(rdfs:label obo:ND_0000163 "logopenic aphasia")
 SubClassOf(obo:ND_0000163 obo:ND_0000161)
@@ -3158,8 +3216,9 @@ SubClassOf(obo:ND_0000171 obo:ND_0000166)
 
 # Class: obo:ND_0000172 (progressive supranuclear palsy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000172 "A degenerative disease of the central nervous system characterized by balance difficulties; OCULAR MOTILITY DISORDERS (supranuclear ophthalmoplegia); DYSARTHRIA; swallowing difficulties; and axial DYSTONIA. Onset is usually in the fifth decade and disease progression occurs over several years. Pathologic findings include neurofibrillary degeneration and neuronal loss in the dorsal MESENCEPHALON; SUBTHALAMIC NUCLEUS; RED NUCLEUS; pallidum; dentate nucleus; and vestibular nuclei.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000172 "Progressive supranuclear palsy is a degenerative tauopathic disease involving the gradual deterioration and death of specific areas of the brain.  The affected brain cells are both neurons and glial cells. The neurons display neurofibrillary tangles, which are clumps of tau protein, a normal part of a brain cell's internal structural skeleton. These tangles are often different from those seen in Alzheimer's disease, but may be structurally similar when they occur in the cerebral cortex.  Their chemical composition is usually different, however, and is similar to that of tangles seen in corticobasal degeneration.  Lewy bodies are seen in some cases, but it is not clear whether this is a variant or an independent co-existing process.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000172 "A tauopathy that typically impairs postural control and voluntary vertical eye movements.")
+AnnotationAssertion(rdfs:comment obo:ND_0000172 "A degenerative disease of the central nervous system characterized by balance difficulties; OCULAR MOTILITY DISORDERS (supranuclear ophthalmoplegia); DYSARTHRIA; swallowing difficulties; and axial DYSTONIA. Onset is usually in the fifth decade and disease progression occurs over several years. Pathologic findings include neurofibrillary degeneration and neuronal loss in the dorsal MESENCEPHALON; SUBTHALAMIC NUCLEUS; RED NUCLEUS; pallidum; dentate nucleus; and vestibular nuclei.")
+AnnotationAssertion(rdfs:comment obo:ND_0000172 "Progressive supranuclear palsy is a degenerative tauopathic disease involving the gradual deterioration and death of specific areas of the brain.  The affected brain cells are both neurons and glial cells. The neurons display neurofibrillary tangles, which are clumps of tau protein, a normal part of a brain cell's internal structural skeleton. These tangles are often different from those seen in Alzheimer's disease, but may be structurally similar when they occur in the cerebral cortex.  Their chemical composition is usually different, however, and is similar to that of tangles seen in corticobasal degeneration.  Lewy bodies are seen in some cases, but it is not clear whether this is a variant or an independent co-existing process.
 
 The principal areas of the brain affected are:
 
@@ -3181,6 +3240,7 @@ AnnotationAssertion(obo:IAO_0000118 obo:ND_0000172 "PSP")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000172 "Steele-Richardson-Olszewski syndrome")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000172 "http://en.wikipedia.org/wiki/Progressive_supranuclear_palsy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000172 "http://neurolex.org/wiki/Category:Progressive_Supranuclear_Palsy")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000172 "https://www.ninds.nih.gov/health-information/disorders/progressive-supranuclear-palsy-psp")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000172 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12697")
 AnnotationAssertion(rdfs:comment obo:ND_0000172 "PSP cases are often split into two subgroups, PSP-Richardson, the classic type, and PSP-Parkinsonism, where a short-term response to levodopa can be obtained.")
 AnnotationAssertion(rdfs:label obo:ND_0000172 "progressive supranuclear palsy")
@@ -3357,14 +3417,16 @@ SubClassOf(obo:ND_0000187 obo:ND_0000166)
 
 # Class: obo:ND_0000188 (cerebral amyloid angiopathy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000188 "A heterogeneous group of sporadic or familial disorders characterized by AMYLOID deposits in the walls of small and medium sized blood vessels of CEREBRAL CORTEX and MENINGES. Clinical features include multiple, small lobar CEREBRAL HEMORRHAGE; cerebral ischemia ( BRAIN ISCHEMIA); and CEREBRAL INFARCTION. Cerebral amyloid angiopathy is unrelated to generalizedAMYLOIDOSIS. Amyloidogenic peptides in this condition are nearly always the same ones found in ALZHEIMER DISEASE.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000188 "Cerebral amyloid angiopathy (CAA), also known as congophilic angiopathy, is a form of angiopathy in which amyloid deposits form in the walls of the blood vessels of the central nervous system.  The amyloid material is only found in the brain and as such the disease is not related to other forms of amyloidosis.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000188 "An angiopathy characterized by deposition of amyloid in the walls of small blood vessels in the cerebral cortex or leptomeninges.")
+AnnotationAssertion(rdfs:comment obo:ND_0000188 "A heterogeneous group of sporadic or familial disorders characterized by AMYLOID deposits in the walls of small and medium sized blood vessels of CEREBRAL CORTEX and MENINGES. Clinical features include multiple, small lobar CEREBRAL HEMORRHAGE; cerebral ischemia ( BRAIN ISCHEMIA); and CEREBRAL INFARCTION. Cerebral amyloid angiopathy is unrelated to generalizedAMYLOIDOSIS. Amyloidogenic peptides in this condition are nearly always the same ones found in ALZHEIMER DISEASE.")
+AnnotationAssertion(rdfs:comment obo:ND_0000188 "Cerebral amyloid angiopathy (CAA), also known as congophilic angiopathy, is a form of angiopathy in which amyloid deposits form in the walls of the blood vessels of the central nervous system.  The amyloid material is only found in the brain and as such the disease is not related to other forms of amyloidosis.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000188 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000188 "CAA")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000188 "amyloid angiopathy")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000188 "congophilic angiopathy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000188 "Kumar: Robbins and Cotran: Pathologic Basis of Disease, 7th ed., 2005")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000188 "http://en.wikipedia.org/wiki/Cerebral_amyloid_angiopathy")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000188 "https://journals.sagepub.com/doi/10.1177/17474930251365861")
 AnnotationAssertion(rdfs:label obo:ND_0000188 "cerebral amyloid angiopathy")
 EquivalentClasses(obo:ND_0000188 ObjectIntersectionOf(obo:ND_0000186 ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006036)))
 SubClassOf(obo:ND_0000188 obo:ND_0000186)
@@ -4039,10 +4101,11 @@ SubClassOf(obo:ND_0001073 obo:ND_0001066)
 
 # Class: obo:ND_0001100 (diagnostic guideline)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001100 "A directive information entity that specifies how to establish a diagnosis according to one or more clinical findings, the concretization of which is realized in a diagnostic process.
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0001100 "A directive information entity that specifies how clinical findings are used to establish a diagnosis in a diagnostic process.")
+AnnotationAssertion(rdfs:comment obo:ND_0001100 "A directive information entity that specifies how to establish a diagnosis according to one or more clinical findings, the concretization of which is realized in a diagnostic process.
 
 Mark Jensen")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001100 "A directive information entity the concretization of which is realized in a diagnostic process and which has a set of diagnostic criteria that consist of clinical findings that have been agreed upon by the medical community to provide sufficient, necessary, or sufficient and necessary warrant for a clinician to reach a particular diagnosis concerning a patient whose clinical picture satisfies the relevant diagnostic criteria.  A diagnostic guideline has as parts the objective of accurately diagnosing patients according to its diagnostic criteria and the directive for the clinician to make the associated diagnosis when the diagnostic criteria have been determined to be satisfied.
+AnnotationAssertion(rdfs:comment obo:ND_0001100 "A directive information entity the concretization of which is realized in a diagnostic process and which has a set of diagnostic criteria that consist of clinical findings that have been agreed upon by the medical community to provide sufficient, necessary, or sufficient and necessary warrant for a clinician to reach a particular diagnosis concerning a patient whose clinical picture satisfies the relevant diagnostic criteria.  A diagnostic guideline has as parts the objective of accurately diagnosing patients according to its diagnostic criteria and the directive for the clinician to make the associated diagnosis when the diagnostic criteria have been determined to be satisfied.
 
 Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0001100 "Alexander P. Cox")
@@ -4058,7 +4121,8 @@ SubClassOf(obo:ND_0001100 obo:IAO_0000033)
 
 # Class: obo:ND_0001101 (diagnostic guideline for mild cognitive impairment)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001101 "*** REVISE ***
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0001101 "A diagnostic guideline that specifies how to evaluate cognitive decline and determine whether it warrants a diagnosis of mild cognitive impairment.")
+AnnotationAssertion(rdfs:comment obo:ND_0001101 "*** REVISE ***
 
 Cognitive impairments beyond those expected based on the age and education of the individual, but which are not significant enough to interfere with their daily activities.
 
@@ -4069,14 +4133,16 @@ MCI is diagnosed when there is:
 1. Evidence of memory impairment
 2. Preservation of general cognitive and functional abilities
 3. Absence of diagnosed dementia")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001101 "Memory complaint, preferably corroborated by an informant
+AnnotationAssertion(rdfs:comment obo:ND_0001101 "Memory complaint, preferably corroborated by an informant
 Objective memory impairment (below 1.5 standard deviations)
 Normal general cognitive functioning
 Intact activities of daily living
 Not demented")
+AnnotationAssertion(obo:IAO_0000116 obo:ND_0001101 "The comments preserve historical descriptions of the criteria associated with this guideline.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0001101 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001101 "Adapted from: http://en.wikipedia.org/wiki/Mild_cognitive_impairment")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001101 "http://www.mejfm.com/journal/Oct2004/Dementia.htm")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0001101 "https://pubmed.ncbi.nlm.nih.gov/10190820/")
 AnnotationAssertion(rdfs:label obo:ND_0001101 "diagnostic guideline for mild cognitive impairment")
 SubClassOf(obo:ND_0001101 obo:ND_0001100)
 
@@ -4468,12 +4534,13 @@ SubClassOf(obo:ND_0001136 obo:ND_0001131)
 
 # Class: obo:ND_0001137 (diagnostic guideline for possible Alzheimers disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001137 "*** REVISE ***
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0001137 "A diagnostic guideline for neurodegenerative dementia that specifies the evidence used to establish a diagnosis of possible Alzheimer's disease.")
+AnnotationAssertion(rdfs:comment obo:ND_0001137 "*** REVISE ***
 
 There is a dementia syndrome with an atypical onset, presentation or progression; and without a known etiology; but no co-morbid diseases capable of producing dementia are believed to be in the origin of it.
 
 Similar to the NINCDS-ADRDA Alzheimer's Criteria are the DSM-IV-TR criteria published by the American Psychiatric Association. At the same time the advances in functional neuroimaging techniques such as PET or SPECT that have already proven their utility to differentiate Alzheimer's disease from other possible causes, have led to proposals of revision of the NINCDS-ADRDA criteria that take into account these techniques.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001137 "A. The development of multiple cognitive deficits manifested by both 
+AnnotationAssertion(rdfs:comment obo:ND_0001137 "A. The development of multiple cognitive deficits manifested by both
 
 (1) memory impairment (impaired ability to learn new information or to recall previously learned information) 
 
@@ -4500,7 +4567,7 @@ F. The disturbance is not better accounted for by another Axis I disorder (e.g.,
 
 
 DSM IV")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001137 "I. Probable AD: Core Diagnostic Features
+AnnotationAssertion(rdfs:comment obo:ND_0001137 "I. Probable AD: Core Diagnostic Features
 A. Dementia established by clinical examination (including MMSE, BRDRS, and neuropsychological testing)
 B. Deficit in at least two areas of cognition 
 i. Memory (required)
@@ -4517,10 +4584,12 @@ III. Features that make a diagnosis of Probable or Possible AD unlikely or uncer
 A. Sudden apoplectic onset
 B. Focal neurologic findings such as hemiparesis, sensory loss, visual field deficits, and incoordination early in the course of the illness
 C. Seizures or gait disturbances at the onset or very early in the course of the illness")
+AnnotationAssertion(obo:IAO_0000116 obo:ND_0001137 "The comments preserve distinct historical material, including the NINCDS-ADRDA and DSM-IV criteria.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0001137 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001137 "NINCDS-ADRDA Criteria for the Diagnosis of Alzheimer's Disease")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001137 "http://behavenet.com/dementia-alzheimers-type")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001137 "http://en.wikipedia.org/wiki/NINCDS-ADRDA_Alzheimer%27s_Criteria")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0001137 "https://pubmed.ncbi.nlm.nih.gov/6610841/")
 AnnotationAssertion(rdfs:label obo:ND_0001137 "diagnostic guideline for possible Alzheimers disease")
 EquivalentClasses(obo:ND_0001137 ObjectIntersectionOf(obo:ND_0001105 ObjectSomeValuesFrom(obo:ND_0004003 ObjectUnionOf(obo:ND_0002003 obo:ND_0002004)) ObjectAllValuesFrom(obo:ND_0004012 obo:ND_0001036)))
 SubClassOf(obo:ND_0001137 obo:ND_0001105)
@@ -4533,7 +4602,8 @@ SubClassOf(obo:ND_0001138 obo:ND_0001105)
 
 # Class: obo:ND_0001139 (diagnostic guideline for probable Alzheimers disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001139 "A. Presence of an early and significant episodic memory impairment that includes the following features:
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0001139 "A diagnostic guideline for neurodegenerative dementia that specifies the evidence used to establish a diagnosis of probable Alzheimer's disease.")
+AnnotationAssertion(rdfs:comment obo:ND_0001139 "A. Presence of an early and significant episodic memory impairment that includes the following features:
 
 1. Gradual and progressive change in memory function reported by patients or
 informants over more than 6 months
@@ -4581,7 +4651,7 @@ Clinical features
 • Cerebrovascular disease
 • Toxic and metabolic abnormalities, all of which may require specific investigations
 • MRI FLAIR or T2 signal abnormalities in the medial temporal lobe that are consistent with infectious or vascular insults")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001139 "I. Probable AD: Core Diagnostic Features
+AnnotationAssertion(rdfs:comment obo:ND_0001139 "I. Probable AD: Core Diagnostic Features
 A. Dementia established by clinical examination (including MMSE, BRDRS, and neuropsychological testing)
 B. Deficit in at least two areas of cognition 
 i. Memory (required)
@@ -4593,8 +4663,11 @@ II. Features that make a diagnosis of Probable or Possible AD unlikely or uncert
 A. Sudden apoplectic onset
 B. Focal neurologic findings such as hemiparesis, sensory loss, visual field deficits, and incoordination early in the course of the illness
 C. Seizures or gait disturbances at the onset or very early in the course of the illness")
+AnnotationAssertion(obo:IAO_0000116 obo:ND_0001139 "The comments preserve the 1984 NINCDS-ADRDA clinical criteria and the 2007 Dubois et al. research criteria as separate historical accounts.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0001139 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001139 "NINCDS-ADRDA Criteria for the Diagnosis of Alzheimer's Disease")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0001139 "https://pubmed.ncbi.nlm.nih.gov/6610841/")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0001139 "https://pubmed.ncbi.nlm.nih.gov/17616482/")
 AnnotationAssertion(rdfs:label obo:ND_0001139 "diagnostic guideline for probable Alzheimers disease")
 EquivalentClasses(obo:ND_0001139 ObjectIntersectionOf(obo:ND_0001137 ObjectSomeValuesFrom(obo:ND_0004003 ObjectIntersectionOf(obo:ND_0002005 ObjectUnionOf(obo:ND_0002006 obo:ND_0002007 obo:ND_0002008 obo:ND_0002009))) ObjectSomeValuesFrom(obo:ND_0004009 obo:ND_0002010) ObjectAllValuesFrom(obo:ND_0004012 obo:ND_0001038)))
 SubClassOf(obo:ND_0001139 obo:ND_0001137)
@@ -4691,13 +4764,14 @@ SubClassOf(obo:ND_0001148 obo:ND_0001143)
 
 # Class: obo:ND_0001149 (diagnostic guideline for definite Alzheimers disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001149 "*** REVISE ***
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0001149 "A diagnostic guideline for neurodegenerative dementia that specifies the evidence used to establish a diagnosis of definite Alzheimer's disease.")
+AnnotationAssertion(rdfs:comment obo:ND_0001149 "*** REVISE ***
 
 The patient meets the criteria for probable Alzheimer's disease and has either:
 1. Both clinical and histopathological (brain biopsy or autopsy) evidence of the disease, as required by the NIA-Reagan criteria for the post-mortem diagnosis of alzheimers disease 
 or
 2. Both clinical and genetic evidence (mutation on chromosome 1, 14, or 21) of alzheimers disease")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0001149 "I. Probable AD: Core Diagnostic Features
+AnnotationAssertion(rdfs:comment obo:ND_0001149 "I. Probable AD: Core Diagnostic Features
 A. Dementia established by clinical examination (including MMSE, BRDRS, and neuropsychological testing)
 B. Deficit in at least two areas of cognition 
 i. Memory (required)
@@ -4720,9 +4794,12 @@ A. Clinical criteria for probable Alzheimer's disease
 B. Histopathologic evidence obtained from a biopsy or autopsy
 
 As AD progresses, patients frequently suffer from neuropsychiatric complications such as agitation, apathy, delusions, hallucinations or depression. In many cases, these constitute a greater burden for caregivers than the cognitive deficits and may require treatment with psychoactive medications.")
+AnnotationAssertion(obo:IAO_0000116 obo:ND_0001149 "The comments preserve separate historical formulations. The 1984 NINCDS-ADRDA criteria require histopathological confirmation, and the 2007 Dubois et al. research proposal also describes a route based on clinical and genetic evidence.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0001149 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001149 "Adapted from: http://en.wikipedia.org/wiki/NINCDS-ADRDA_Alzheimer%27s_Criteria")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001149 "NINCDS-ADRDA Criteria for the Diagnosis of Alzheimer's Disease")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0001149 "https://pubmed.ncbi.nlm.nih.gov/6610841/")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0001149 "https://pubmed.ncbi.nlm.nih.gov/17616482/")
 AnnotationAssertion(rdfs:label obo:ND_0001149 "diagnostic guideline for definite Alzheimers disease")
 EquivalentClasses(obo:ND_0001149 ObjectIntersectionOf(obo:ND_0001139 ObjectSomeValuesFrom(obo:ND_0004003 ObjectUnionOf(obo:ND_0002001 obo:ND_0002002))))
 SubClassOf(obo:ND_0001149 obo:ND_0001139)
