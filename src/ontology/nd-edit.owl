@@ -1637,14 +1637,16 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000049 "http://ontology.neuinfo.o
 AnnotationAssertion(rdfs:label obo:ND_0000049 "globoid cell leukodystrophy")
 SubClassOf(obo:ND_0000049 obo:ND_0002022)
 
-# Class: obo:ND_0000050 (classic globoid cell leukodystrophy)
+# Class: obo:ND_0000050 (obsolete classic globoid cell leukodystrophy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000050 "An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES andPSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000050 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000050 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000050 "https://www.ncbi.nlm.nih.gov/medgen/148270")
+AnnotationAssertion(obo:IAO_0100001 obo:ND_0000050 obo:ND_0000052)
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000050 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12534")
-AnnotationAssertion(rdfs:label obo:ND_0000050 "classic globoid cell leukodystrophy")
-SubClassOf(obo:ND_0000050 obo:ND_0000049)
+AnnotationAssertion(rdfs:comment obo:ND_0000050 "Duplicate of infantile globoid cell leukodystrophy (ND_0000052).")
+AnnotationAssertion(rdfs:label obo:ND_0000050 "obsolete classic globoid cell leukodystrophy")
+AnnotationAssertion(owl:deprecated obo:ND_0000050 "true"^^xsd:boolean)
 
 # Class: obo:ND_0000051 (early onset globoid cell leukodystrophy)
 
@@ -1657,10 +1659,15 @@ SubClassOf(obo:ND_0000051 obo:ND_0000049)
 
 # Class: obo:ND_0000052 (infantile globoid cell leukodystrophy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000052 "An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES andPSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses.")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000052 "A form of globoid cell leukodystrophy in which clinical manifestations begin in infancy.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000052 "Alexander P. Cox")
+AnnotationAssertion(obo:IAO_0000118 obo:ND_0000052 "classic globoid cell leukodystrophy")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000052 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000052 "https://www.ncbi.nlm.nih.gov/books/NBK1238/")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000052 "https://www.ncbi.nlm.nih.gov/medgen/148270")
+AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000052 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12534")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000052 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12535")
+AnnotationAssertion(rdfs:comment obo:ND_0000052 "An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES andPSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses.")
 AnnotationAssertion(rdfs:label obo:ND_0000052 "infantile globoid cell leukodystrophy")
 SubClassOf(obo:ND_0000052 obo:ND_0000049)
 
