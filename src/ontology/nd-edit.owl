@@ -1279,22 +1279,20 @@ autonomic dysreflexia is thought to result when nerve signals in the spinal cord
 AnnotationAssertion(rdfs:label obo:ND_0000021 "autonomic dysreflexia")
 SubClassOf(obo:ND_0000021 obo:ND_0000007)
 
-# Class: obo:ND_0000022 (multiple system atrophy)
+# Class: obo:ND_0000022 (obsolete multiple system atrophy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000022 "Multiple system atrophy (MSA) is a rare condition that causes symptoms similar to Parkinson's disease. However, patients with MSA have more widespread damage to the part of the nervous system that controls important functions such as heart rate, blood pressure, and sweating.
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0000022 "Alexander P. Cox")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000022 "http://www.ncbi.nlm.nih.gov/pubmedhealth/PMH0001764/")
+AnnotationAssertion(obo:IAO_0100001 obo:ND_0000022 obo:ND_0000129)
+AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000022 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12576")
+AnnotationAssertion(rdfs:comment obo:ND_0000022 "Duplicate of ND_0000129. The original autonomic nervous system disease parent was transferred to the retained class.")
+AnnotationAssertion(rdfs:comment obo:ND_0000022 "Multiple system atrophy (MSA) is a rare condition that causes symptoms similar to Parkinson's disease. However, patients with MSA have more widespread damage to the part of the nervous system that controls important functions such as heart rate, blood pressure, and sweating.
 
 The cause is unknown. MSA develops gradually and is most often diagnosed in men older than 60.
 
 Synonyms for multiple system atrophy include: Shy-Drager syndrome Neurologic orthostatic hypotension; Shy-McGee-Drager syndrome; Parkinson's plus syndrome; MSA-P; and MSA-C")
-AnnotationAssertion(obo:IAO_0000117 obo:ND_0000022 "Alexander P. Cox")
-AnnotationAssertion(obo:IAO_0000118 obo:ND_0000022 "Shy-Drager syndrome")
-AnnotationAssertion(obo:IAO_0000119 obo:ND_0000022 "http://www.ncbi.nlm.nih.gov/pubmedhealth/PMH0001764/")
-AnnotationAssertion(obo:IAO_0000232 obo:ND_0000022 "NIF-Dysfunction lists multiple system atrophy as 'Shy-Drager syndrome'.
-
-*** THIS TERM IS A DUPLICATE OF TERM ND_0000129 ***")
-AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000022 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12576")
-AnnotationAssertion(rdfs:label obo:ND_0000022 "multiple system atrophy")
-SubClassOf(obo:ND_0000022 obo:ND_0000007)
+AnnotationAssertion(rdfs:label obo:ND_0000022 "obsolete multiple system atrophy")
+AnnotationAssertion(owl:deprecated obo:ND_0000022 "true"^^xsd:boolean)
 
 # Class: obo:ND_0000023 (Charcot-Marie tooth disease)
 
@@ -2539,16 +2537,18 @@ SubClassOf(obo:ND_0000128 obo:ND_0000122)
 
 # Class: obo:ND_0000129 (multiple system atrophy)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000129 "Multiple system atrophy (MSA) is a degenerative neurological disorder. MSA is associated with the degeneration of nerve cells in specific areas of the brain. This cell degeneration causes problems with movement, balance and other autonomic functions of the body such as bladder control or blood pressure regulation. The cause of MSA is unknown.
-
-*** LIST THE SPECIFIC AREAS OF THE BRAIN AFFECTED ***")
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0000129 "A progressive neurodegenerative disease that features alpha-synuclein inclusions in oligodendrocytes and can present with autonomic dysfunction, parkinsonism, or cerebellar impairment in varying combinations.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000129 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000129 "MSA")
+AnnotationAssertion(obo:IAO_0000118 obo:ND_0000129 "Shy-Drager syndrome")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000129 "http://en.wikipedia.org/wiki/Multiple_system_atrophy")
-AnnotationAssertion(obo:IAO_0000232 obo:ND_0000129 "This class already appears in NIF-Dysfunction!!!  It is a duplicate of ND_0000022.")
+AnnotationAssertion(obo:IAO_0000119 obo:ND_0000129 "https://pmc.ncbi.nlm.nih.gov/articles/PMC9321158/")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000129 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12573")
+AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000129 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12576")
+AnnotationAssertion(rdfs:comment obo:ND_0000129 "Shy-Drager syndrome is a historical name associated with prominent autonomic dysfunction.")
 AnnotationAssertion(rdfs:label obo:ND_0000129 "multiple system atrophy")
 EquivalentClasses(obo:ND_0000129 ObjectIntersectionOf(obo:ND_0000068 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003003) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006040)))
+SubClassOf(obo:ND_0000129 obo:ND_0000007)
 SubClassOf(obo:ND_0000129 obo:ND_0000068)
 
 # Class: obo:ND_0000130 (olivopontocerebellar atrophy)
